@@ -146,7 +146,6 @@
     <string name="developer_blog">Ontwikkelaarsblog</string>
     <string name="developer_blog_tagline">Ontwikkelnotities, tutorials &amp; achter de schermen</string>
     <string name="blog_promo_title">Iets nieuws van de ontwikkelaar</string>
-    <string name="blog_promo_message">Ik heb net de SimpMusic-blog gelanceerd op simpmusic.org — met het verhaal achter SimpMusic, diepgaande artikelen over muziektechnologie en technische notities. Lees hem eens als je nieuwsgierig bent ✨</string>
     <string name="visit_blog">Naar de blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Titel</string>
@@ -233,8 +232,6 @@
     <string name="skip_sponsor_part_of_video">Gesponsord deel van video overslaan</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">Er is een onverwachte fout opgetreden. Sorry voor het ongemak.</string>
     <string name="customactivityoncrash_error_activity_restart_app">App opnieuw starten</string>
-    <string name="help_build_lyrics_database"></string>
-    <string name="help_build_lyrics_database_description">Stuur je opgeslagen songteksten naar de database van SimpMusic Lyrics</string>
     <string name="customactivityoncrash_error_activity_close_app">App sluiten</string>
     <string name="customactivityoncrash_error_activity_error_details">Foutdetails</string>
     <string name="customactivityoncrash_error_activity_error_details_title">Foutdetails</string>
@@ -305,7 +302,6 @@
     <string name="older_first">Oudste eerst</string>
     <string name="newer_first">Nieuwste eerst</string>
     <string name="added_date">Datum toegevoegd</string>
-    <string name="credit_app">Een eenvoudige muziekapp met YouTube Music als backend \n\nSimpMusic is een opensourceproject om muziek van YouTube en YouTube Music te streamen zonder advertenties en tracking. SimpMusic biedt veel functies:\n\n - Muziek streamen \n - Gesynchroniseerde songteksten\n - Persoonlijke gegevens\n - enz… \n\nSimpMusic is altijd gratis en zonder advertenties\n\nGemaakt met ❤️ door Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="issue_tracker">Issuetracker</string>
     <string name="featured_playlists">Uitgelichte afspeellijsten</string>
     <string name="featured_inArtist">Te zien op</string>
@@ -488,7 +484,6 @@
     <string name="loading">Laden</string>
     <string name="updating">Bijwerken</string>
     <string name="go_to_log_in_page">Naar de inlogpagina</string>
-    <string name="log_in_warning">YouTube Music vereist nu dat je inlogt om muziek te streamen, en Piped Instance werkt soms ook niet. Log in bij YouTube voor een betere ervaring met SimpMusic.</string>
     <string name="spotify_canvas_cache">Spotify Canvas-cache</string>
     <string name="clear_canvas_cache">Canvas-cache wissen</string>
     <string name="listening_history">Luistergeschiedenis</string>
@@ -538,12 +533,9 @@
     <string name="other_version">Andere versie</string>
     <string name="later">Later</string>
     <string name="give_a_star">Geef een ster</string>
-    <string name="enjoying_simpmusic">Vind je SimpMusic leuk</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Als je SimpMusic graag gebruikt, geef SimpMusic dan een ster op GitHub of laat een review achter op</string>
     <string name="if_you_love_my_work_consider">"Als je mijn werk waardeert, overweeg dan "</string>
     <string name="buying_me_a_coffee">een koffie voor me te kopen.</string>
     <string name="footguns_promo_title">Elke valkuil waar ik in trapte</string>
-    <string name="footguns_promo_message">SimpMusic heeft me veel nachten gekost door valkuilen in Kotlin en Compose waar geen enkele documentatie me voor waarschuwde. Ik heb ze allemaal opgeschreven in kotlin-footguns, zodat jij niet dezelfde nachten kwijtraakt. Als het je ook maar één nacht scheelt, zou een ster veel voor me betekenen.</string>
     <string name="fade_audio_effect">Audio-fade-effect</string>
     <string name="disabled">Uitschakelen</string>
     <string name="fade_audio_effect_duration">Duur van audio-fade-effect (ms) (0 om uit te schakelen)</string>
@@ -623,7 +615,7 @@
     <string name="backup_downloaded">Back-up van gedownloade gegevens</string>
     <string name="backup_downloaded_description">Back-up van de gegevens van alle gedownloade nummers</string>
     <string name="auto_backup">Automatische back-up</string>
-    <string name="auto_backup_description">Maakt automatisch een back-up van je gegevens in de map Downloads/SimpMusic</string>
+    <string name="auto_backup_description">Maakt automatisch een back-up van je gegevens in de map Downloads</string>
     <string name="backup_frequency">Back-upfrequentie</string>
     <string name="daily">Dagelijks</string>
     <string name="weekly">Wekelijks</string>
@@ -807,7 +799,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Afspeellijsten importeren</string>
     <string name="import_playlists_from_other_apps">Afspeellijsten importeren uit een andere app</string>
-    <string name="import_data_intro">Importeren haalt afspeellijsten binnen die zijn geconverteerd vanuit Spotify, Apple Music of een andere YT Music-client, inclusief afspeellijsten en albums via een Spotify- of Apple Music-link.\nConversietool: https://www.simpmusic.org/tools\nIn SimpMusic kunnen alleen afspeellijstbestanden in ons eigen formaat worden geïmporteerd</string>
     <string name="import_reading_file">Bestand lezen…</string>
     <string name="import_progress_matching">Nummers zoeken op YouTube Music: %1$d van %2$d</string>
     <string name="import_progress_songs">%1$d van %2$d nummers</string>
@@ -815,7 +806,7 @@
     <string name="import_result_not_found">%1$d nummers zijn niet gevonden op YouTube Music en zijn weggelaten.</string>
     <string name="import_result_skipped">%1$d items overgeslagen omdat hun nummer in het bestand ontbrak.</string>
     <string name="import_failed">Importeren mislukt</string>
-    <string name="import_invalid_file">Dit is geen geldig Bunyu Audio-importbestand. Converteer je bibliotheek eerst op simpmusic.org.</string>
+
     <string name="analytics">Statistieken</string>
     <string name="select_all">Alles selecteren</string>
     <string name="n_selected">%1$d geselecteerd</string>
@@ -878,7 +869,7 @@
     <string name="lt_scan_not_a_room">Die QR-code is geen Listen Together-kamer</string>
     <string name="lt_scan_unreadable">Geen Listen Together-QR-code gevonden in die afbeelding</string>
     <string name="lt_scan_camera_needed">Bunyu Audio gebruikt de camera alleen om de QR-code van de kamer te scannen.</string>
-    <string name="lt_scan_camera_blocked">Cameratoegang staat uit voor SimpMusic. Zet hem aan in Instellingen om de code te scannen.</string>
+    <string name="lt_scan_camera_blocked">Cameratoegang staat uit voor Bunyu Audio. Zet hem aan in Instellingen om de code te scannen.</string>
     <string name="lt_already_in_room">Verlaat deze kamer voordat je een andere binnengaat</string>
     <string name="share_lyrics">Songtekst delen</string>
     <string name="share_lyrics_select_title">Regels selecteren</string>
@@ -993,7 +984,7 @@
     <string name="login_sync_nothing_signed_in">Je bent nog bij geen enkele dienst ingelogd.</string>
     <string name="login_sync_camera_needed">Bunyu Audio gebruikt de camera alleen om de code op je computer te scannen.</string>
     <string name="login_sync_allow_camera">Camera toestaan</string>
-    <string name="login_sync_camera_blocked">Cameratoegang staat uit voor SimpMusic. Zet hem aan in Instellingen om de code te scannen.</string>
+    <string name="login_sync_camera_blocked">Cameratoegang staat uit voor Bunyu Audio. Zet hem aan in Instellingen om de code te scannen.</string>
     <string name="login_sync_open_settings">Instellingen openen</string>
     <string name="login_sync_no_camera">Er is geen camera beschikbaar om de code te scannen.</string>
     <string name="login_sync_unreachable">Kan de computer niet bereiken. Zorg dat je telefoon op hetzelfde netwerk of tailnet zit en probeer het opnieuw.</string>
@@ -1053,7 +1044,6 @@
     <string name="library_sync_logins_waiting">Wachten tot %1$s accepteert. Bevestig op de computer.</string>
     <string name="library_sync_logins_declined">%1$s heeft de logins niet geaccepteerd.</string>
     <string name="modified_build_title">Niet-officiële app</string>
-    <string name="modified_build_message">Je gebruikt een niet-officiële kopie van SimpMusic die door iemand anders is aangepast of opnieuw verpakt. Deze kan niet worden gebruikt. Download de officiële versie van simpmusic.org.</string>
     <string name="taste_title">Wat is je muzieksmaak?</string>
     <string name="taste_invite">Laat AI je luistergedrag van de afgelopen 12 maanden lezen en het je vertellen.</string>
     <string name="taste_loading_title">Je muzieksmaak lezen…</string>

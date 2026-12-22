@@ -146,7 +146,6 @@
     <string name="developer_blog">Blog de desarrolladores</string>
     <string name="developer_blog_tagline">Leer notas de desarrollo, tutoriales &amp; detrás de la escena</string>
     <string name="blog_promo_title">Algo nuevo del desarrollador</string>
-    <string name="blog_promo_message">Acabo de lanzar el blog de SimpMusic en simpmusic.org: ahí comparto la historia detrás de SimpMusic, un análisis profundos sobre tecnología musical y notas de ingeniería. Dale un vistazo si tienes curiosidad ✨</string>
     <string name="visit_blog">Visita el blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Título</string>
@@ -233,8 +232,6 @@
     <string name="skip_sponsor_part_of_video">Omitir patrocinadores en el vídeo</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">Se ha producido un error inesperado. Disculpa las molestias.</string>
     <string name="customactivityoncrash_error_activity_restart_app">Reiniciar app</string>
-    <string name="help_build_lyrics_database">Ayuda a SimpMusic a contruir la base de datos de letras</string>
-    <string name="help_build_lyrics_database_description">Envía tus letras guardadas a la base de datos de letras de SimpMusic</string>
     <string name="customactivityoncrash_error_activity_close_app">Cerrar app</string>
     <string name="customactivityoncrash_error_activity_error_details">Detalles del error</string>
     <string name="customactivityoncrash_error_activity_error_details_title">Detalles del error</string>
@@ -305,7 +302,6 @@
     <string name="older_first">Primero antiguo</string>
     <string name="newer_first">Primero nuevo</string>
     <string name="added_date">Fecha añadida</string>
-    <string name="credit_app">Una aplicación de música sencilla que utiliza YouTube Music como backend \n\nSimpMusic es un proyecto de código abierto para transmitir música desde YouTube y YouTube Music sin anuncios ni seguimiento. SimpMusic ofrece muchas funciones:\n\n - Transmisión de música \n - Letras sincronizadas\n - Personalizar datos\n - etc... \n\nSimpMusic es siempre gratuito y sin anuncios\n\nCompilado con ❤️ de Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="issue_tracker">Rastreador de errores</string>
     <string name="featured_playlists">Listas de reproducción destacadas</string>
     <string name="featured_inArtist">Destacado en</string>
@@ -488,7 +484,6 @@
     <string name="loading">Cargando</string>
     <string name="updating">Actualizando</string>
     <string name="go_to_log_in_page">Ir a la página de inicio de sesión</string>
-    <string name="log_in_warning">YouTube Music ahora requiere que inicie sesión para transmitir música, Piped Instance en algún momento no puede funcionar también. Deberías iniciar sesión en YouTube para tener una mejor experiencia con SimpMusic.</string>
     <string name="spotify_canvas_cache">Caché de Spotify Canvas</string>
     <string name="clear_canvas_cache">Limpiar caché del lienzo</string>
     <string name="listening_history">Historial de escucha</string>
@@ -538,12 +533,9 @@
     <string name="other_version">Otras versiones</string>
     <string name="later">Más tarde</string>
     <string name="give_a_star">Dar una estrella</string>
-    <string name="enjoying_simpmusic">Disfrutando SimpMusic</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Si te gusta usar SimpMusic, da una estrella a SimpMusic en gituhb o deja una reseña</string>
     <string name="if_you_love_my_work_consider">"Si amas mi trabajo, considera "</string>
     <string name="buying_me_a_coffee">comprame un café.</string>
     <string name="footguns_promo_title">Every trap I fell into</string>
-    <string name="footguns_promo_message">SimpMusic me costó muchas noches en Kotlin y trampas de Compose sobre las que ninguna documentación me advirtió. Escribí a cada uno de ellos en kotlin-footguns, para que no pierdas las mismas noches. Si te ahorra al menos una de las tuyas, una estrella significaría mucho para mí.</string>
     <string name="fade_audio_effect">Efecto de desvanecimiento de audio</string>
     <string name="disabled">Desactivar</string>
     <string name="fade_audio_effect_duration">Duración del efecto de fundido (ms) (Establecer a 0 para desactivar)</string>
@@ -623,7 +615,7 @@
     <string name="backup_downloaded">Respaldar datos descargados</string>
     <string name="backup_downloaded_description">Respaldar todos los datos de canciones descargadas</string>
     <string name="auto_backup">Copia de seguridad automática</string>
-    <string name="auto_backup_description">Realiza una copia de seguridad automática de tus datos en la carpeta Descargas/SimpMusic</string>
+    <string name="auto_backup_description">Realiza una copia de seguridad automática de tus datos en la carpeta Descargas/Bunyu Audio</string>
     <string name="backup_frequency">Frecuencia de copias de seguridad</string>
     <string name="daily">Diariamente</string>
     <string name="weekly">Semanalmente</string>
@@ -807,7 +799,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importar listas de reproducción</string>
     <string name="import_playlists_from_other_apps">Importar listas de reproducción desde otra aplicación</string>
-    <string name="import_data_intro">La importación trae listas de reproducción convertidas desde Spotify, Apple Music u otra aplicación cliente de YT Music, incluidas listas y álbumes de un enlace de Spotify o Apple Music.\nHerramienta de conversión: https://www.simpmusic.org/tools\nEn SimpMusic solo se pueden importar archivos de listas de reproducción en nuestro propio formato</string>
     <string name="import_reading_file">Leyendo archivo…</string>
     <string name="import_progress_matching">Buscando canciones en YouTube Music: %1$d de %2$d</string>
     <string name="import_progress_songs">%1$d de %2$d canciones</string>
@@ -815,7 +806,7 @@
     <string name="import_result_not_found">No se encontraron %1$d canciones en YouTube Music y se omitieron.</string>
     <string name="import_result_skipped">Se omitieron %1$d entradas porque su canción no estaba en el archivo.</string>
     <string name="import_failed">Error en la importación</string>
-    <string name="import_invalid_file">Este archivo no es un archivo de importación válido de SimpMusic. Convierte tu biblioteca en simpmusic.org primero.</string>
+
     <string name="analytics">Analíticas</string>
     <string name="select_all">Seleccionar todo</string>
     <string name="n_selected">%1$d seleccionados</string>
@@ -878,7 +869,7 @@
     <string name="lt_scan_not_a_room">Ese código QR no es una sala de Listen Together</string>
     <string name="lt_scan_unreadable">No se encontró ningún código QR de Listen Together en esa imagen</string>
     <string name="lt_scan_camera_needed">Bunyu Audio usa la cámara solo para escanear el código QR de la sala.</string>
-    <string name="lt_scan_camera_blocked">El acceso a la cámara está desactivado para SimpMusic. Actívalo en Ajustes para escanear el código.</string>
+    <string name="lt_scan_camera_blocked">El acceso a la cámara está desactivado para Bunyu Audio. Actívalo en Ajustes para escanear el código.</string>
     <string name="lt_already_in_room">Sal de esta sala antes de unirte a otra</string>
     <string name="share_lyrics">Compartir letra</string>
     <string name="share_lyrics_select_title">Seleccionar líneas</string>
@@ -993,7 +984,7 @@
     <string name="login_sync_nothing_signed_in">Aún no has iniciado sesión en ningún servicio.</string>
     <string name="login_sync_camera_needed">Bunyu Audio sólo utiliza la cámara  para escanear el código mostrado en tu ordenador.</string>
     <string name="login_sync_allow_camera">Permitir cámara</string>
-    <string name="login_sync_camera_blocked">El acceso a la cámara está desactivado para SimpMusic. Actívalo en Ajustes para escanear el código.</string>
+    <string name="login_sync_camera_blocked">El acceso a la cámara está desactivado para Bunyu Audio. Actívalo en Ajustes para escanear el código.</string>
     <string name="login_sync_open_settings">Abrir configuración</string>
     <string name="login_sync_no_camera">No hay cámara disponible para escanear el código.</string>
     <string name="login_sync_unreachable">No se pudo conectar con el ordenador. Asegúrate de que tu teléfono está en la misma red o tailnet e inténtalo de nuevo.</string>
@@ -1053,7 +1044,6 @@
     <string name="library_sync_logins_waiting">Esperando a que %1$s acepte. Confirma en el ordenador.</string>
     <string name="library_sync_logins_declined">%1$s no aceptó las sesiones.</string>
     <string name="modified_build_title">Aplicación no oficial</string>
-    <string name="modified_build_message">Estás usando una copia no oficial de SimpMusic que fue modificada o reempaquetada por otra persona. No se puede utilizar. Descargue la versión oficial de simpmusic.org.</string>
     <string name="taste_title">¿Cuál es tu gusto musical?</string>
     <string name="taste_invite">Deja que IA lea los últimos 12 meses de tu escucha y te cuente.</string>
     <string name="taste_loading_title">Leyendo tus gustos…</string>

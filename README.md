@@ -6,10 +6,15 @@ This Android fork changes how the app handles third-party requests, build depend
 
 - **Lyrics** start with YouTube alone on a fresh install. You can enable other providers individually. Restored settings may re-enable them.
 - **Background requests** no longer fetch TIDAL credentials or promotions at startup. The upstream chart request is removed, so that chart stays empty.
-- **Automatic update checks, blog notifications and scrobbling** for Last.fm, ListenBrainz, Libre.fm and teal.fm default to off.
+- **Upstream update checks, blog notifications and automatic lyrics contributions** are disabled, including for restored settings. Scrobbling defaults to off.
 - **Cleartext HTTP** is disabled for clients that follow Android’s network security policy. This may affect local streaming.
 
 Playback still contacts YouTube. Optional integrations can contact other services. These changes do not enforce a network allowlist.
+
+## Android interface
+
+- Removed promotional dialogs, community links and the lyrics contribution request from Home and Settings. Credits retains the required attribution.
+- Google sign-in opens with at least 135% text scaling and supports pinch-to-zoom.
 
 ## Android build changes
 

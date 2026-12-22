@@ -1,3 +1,4 @@
+// Modified for Bunyu Audio.
 /*
  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
  * Copyright (C) 2023-present maxrave-dev and contributors
@@ -156,7 +157,7 @@ fun ShareLyricsSheet(
     val fileName =
         remember(songTitle) {
             val stem = songTitle.ifBlank { "lyrics" }.take(32).map { if (it.isLetterOrDigit()) it else '_' }.joinToString("")
-            "SimpMusic_${stem}_${Random.nextInt(100_000, 999_999)}.png"
+            "BunyuAudio_${stem}_${Random.nextInt(100_000, 999_999)}.png"
         }
 
     // Saving is the only half that can be refused: sharing goes through the app's own cache, which

@@ -146,7 +146,6 @@
     <string name="developer_blog">Tərtibatçı bloqu</string>
     <string name="developer_blog_tagline">Tərtibat qeydləri, təlimatlar &amp; pərdəarxası</string>
     <string name="blog_promo_title">Tərtibatçıdan yenilik</string>
-    <string name="blog_promo_message">SimpMusic bloqunu simpmusic.org-da yenicə açdım — SimpMusic-in yaranma hekayəsini, musiqi texnologiyaları haqqında dərin yazıları və mühəndislik qeydlərini paylaşıram. Maraqlıdırsa, oxu ✨</string>
     <string name="visit_blog">Bloqa keç</string>
     <string name="paypal">PayPal</string>
     <string name="title">Başlıq</string>
@@ -229,12 +228,10 @@
     <string name="save">Saxla</string>
     <string name="crop_cover">Üz qabığını kəs</string>
     <string name="saved">Saxlanıldı</string>
-    <string name="sponsor_block_intro">SponsorBlock YouTube videolarının yorucu hissələrini ötürmək üçün toplu mənbə sistemidir.\nƏtraflı məlumat: https://sponsor.ajay.app/\nSimpMusic-də SponsorBlock ancaq cihaz onlayndısa əlçatandır</string>
+    <string name="sponsor_block_intro">SponsorBlock YouTube videolarının yorucu hissələrini ötürmək üçün toplu mənbə sistemidir.\nƏtraflı məlumat: https://sponsor.ajay.app/\nBunyu Audio-də SponsorBlock ancaq cihaz onlayndısa əlçatandır</string>
     <string name="skip_sponsor_part_of_video">Videonun sponsor hissəsini ötür</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">Gözlənilməz xəta baş verdi. Narahatçılıq üçün üzr istəyirik.</string>
     <string name="customactivityoncrash_error_activity_restart_app">Tətbiqi yenidən başlat</string>
-    <string name="help_build_lyrics_database">SimpMusic Lyrics-ə lirika bazasını qurmağa kömək et</string>
-    <string name="help_build_lyrics_database_description">Saxladığın lirikaları SimpMusic Lyrics bazasına göndər</string>
     <string name="customactivityoncrash_error_activity_close_app">Tətbiqi bağla</string>
     <string name="customactivityoncrash_error_activity_error_details">Xəta təfsilatları</string>
     <string name="customactivityoncrash_error_activity_error_details_title">Xəta təfsilatları</string>
@@ -305,7 +302,6 @@
     <string name="older_first">Əvvəlcə köhnələr</string>
     <string name="newer_first">Əvvəlcə yenilər</string>
     <string name="added_date">Əlavə edilmə tarixi</string>
-    <string name="credit_app">Geri çıxış üçün YouTube Music işlədən sadə musiqi tətbiqi \n\nSimpMusic reklam və izləmə olmadan YouTube və YouTube Music-dən musiqi yayımlamaq üçün açıq mənbə layihədir. SimpMusic bir çox xüsusiyyətləri təmin edir:\n\n - Musiqi yayımı\n - Sinxronlaşdırılan lirika\n - Məlumatları fərdiləşdir\n - və s... \n\nSimpMusic həmişə pulsuzdur və reklam yoxdur\n\nTuan Minh Nguyen Duc (maxrave-dev) ❤️- ilə qurur</string>
     <string name="issue_tracker">Problem İzləyici</string>
     <string name="featured_playlists">Xüsusi Pleylistlər</string>
     <string name="featured_inArtist">Seçilənlər</string>
@@ -488,7 +484,6 @@
     <string name="loading">Yüklənilir</string>
     <string name="updating">Yenilənir</string>
     <string name="go_to_log_in_page">Giriş səhifəsinə keç</string>
-    <string name="log_in_warning">YouTube Music indi musiqi yayımı üçün daxil olmanızı tələb edir, Piped Serveri də hərdən işləyə bilməz. SimpMusic ilə daha yaxşı təcrübə əldə etmək üçün YouTube-a daxil olmalısınız.</string>
     <string name="spotify_canvas_cache">Spotify Canvas Keşkəsi</string>
     <string name="clear_canvas_cache">Canvas keşkəsin təmizlə</string>
     <string name="listening_history">Dinləmə tarixçəsi</string>
@@ -538,12 +533,9 @@
     <string name="other_version">Digər versiya</string>
     <string name="later">Sonra</string>
     <string name="give_a_star">Ulduz ver</string>
-    <string name="enjoying_simpmusic">SimpMusic xoşuna gəlir</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">SimpMusic xoşuna gəlirsə, GitHub-da SimpMusic-ə ulduz ver və ya rəy yaz:</string>
     <string name="if_you_love_my_work_consider">"İşimi bəyənirsənsə, "</string>
     <string name="buying_me_a_coffee">mənə bir qəhvə al.</string>
     <string name="footguns_promo_title">Düşdüyüm bütün tələlər</string>
-    <string name="footguns_promo_message">SimpMusic mənə heç bir sənədin xəbərdarlıq etmədiyi Kotlin və Compose tələləri ucbatından çox gecəyə başa gəldi. Onların hamısını kotlin-footguns-da yazdım ki, sən eyni gecələri itirməyəsən. Əgər sənin heç olmasa bir gecəni xilas etsə, bir ulduz mənim üçün çox şey deməkdir.</string>
     <string name="fade_audio_effect">Səsin sönmə effekti</string>
     <string name="disabled">Deaktiv et</string>
     <string name="fade_audio_effect_duration">Səsin sönmə effektinin müddəti (ms) (deaktiv etmək üçün 0 yaz)</string>
@@ -623,7 +615,7 @@
     <string name="backup_downloaded">Yüklənmiş məlumatların ehtiyat nüsxəsi</string>
     <string name="backup_downloaded_description">Bütün yüklənmiş mahnıların məlumatlarının ehtiyat nüsxəsini çıxarır</string>
     <string name="auto_backup">Avtomatik ehtiyat nüsxə</string>
-    <string name="auto_backup_description">Məlumatlarının ehtiyat nüsxəsini avtomatik olaraq Downloads/SimpMusic qovluğuna çıxarır</string>
+    <string name="auto_backup_description">Məlumatlarının ehtiyat nüsxəsini avtomatik olaraq Downloads qovluğuna çıxarır</string>
     <string name="backup_frequency">Ehtiyat nüsxə tezliyi</string>
     <string name="daily">Gündəlik</string>
     <string name="weekly">Həftəlik</string>
@@ -807,7 +799,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Pleylistləri idxal et</string>
     <string name="import_playlists_from_other_apps">Başqa tətbiqdən pleylistləri idxal et</string>
-    <string name="import_data_intro">İdxal Spotify, Apple Music və ya başqa YT Music müştəri tətbiqindən çevrilmiş pleylistləri, o cümlədən Spotify və ya Apple Music linkindən pleylist və albomları gətirir.\nÇevirmə aləti: https://www.simpmusic.org/tools\nSimpMusic-də yalnız öz formatımızda olan pleylist faylları idxal edilə bilər</string>
     <string name="import_reading_file">Fayl oxunur…</string>
     <string name="import_progress_matching">YouTube Music-də mahnılar axtarılır: %2$d mahnıdan %1$d</string>
     <string name="import_progress_songs">%2$d mahnıdan %1$d</string>
@@ -815,7 +806,7 @@
     <string name="import_result_not_found">%1$d mahnı YouTube Music-də tapılmadı və çıxarıldı.</string>
     <string name="import_result_skipped">Mahnısı faylda olmadığı üçün %1$d qeyd keçildi.</string>
     <string name="import_failed">İdxal alınmadı</string>
-    <string name="import_invalid_file">Bu fayl etibarlı Bunyu Audio idxal faylı deyil. Əvvəlcə kitabxananı simpmusic.org-da çevir.</string>
+
     <string name="analytics">Analitika</string>
     <string name="select_all">Hamısını seç</string>
     <string name="n_selected">%1$d seçildi</string>
@@ -1053,7 +1044,6 @@
     <string name="library_sync_logins_waiting">%1$s-in qəbul etməsi gözlənilir. Kompüterdə təsdiqlə.</string>
     <string name="library_sync_logins_declined">%1$s girişləri qəbul etmədi.</string>
     <string name="modified_build_title">Qeyri-rəsmi tətbiq</string>
-    <string name="modified_build_message">Başqası tərəfindən dəyişdirilmiş və ya yenidən paketlənmiş qeyri-rəsmi SimpMusic nüsxəsindən istifadə edirsən. Ondan istifadə etmək olmaz. Rəsmi versiyanı simpmusic.org-dan yüklə.</string>
     <string name="taste_title">Musiqi zövqün necədir?</string>
     <string name="taste_invite">Qoy süni intellekt son 12 ayda dinlədiklərini oxuyub sənə desin.</string>
     <string name="taste_loading_title">Musiqi zövqün oxunur…</string>

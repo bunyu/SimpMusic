@@ -150,7 +150,6 @@
     <string name="developer_blog">Blog dewelopera</string>
     <string name="developer_blog_tagline">Czytaj notatki deweloperów &amp; poradniki i materiały zza kulis</string>
     <string name="blog_promo_title">Nowości od dewelopera</string>
-    <string name="blog_promo_message">​Właśnie wystartowałem z moim osobistym blogiem pod adresem simpmusic.org – dzielę się tam historią powstania SimpMusic, technicznymi analizami ze świata music-tech oraz notatkami inżynieryjnymi. Zajrzyj, jeśli jesteś ciekawy ✨</string>
     <string name="visit_blog">Odwiedź blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Tytuł</string>
@@ -237,8 +236,6 @@
     <string name="skip_sponsor_part_of_video">Pomiń część filmu sponsora</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">Wystąpił nieoczekiwany błąd. Przepraszamy za niedogodności.</string>
     <string name="customactivityoncrash_error_activity_restart_app">Zrestartuj aplikację</string>
-    <string name="help_build_lyrics_database">Pomóż zbudować bazę tekstów piosenek SimpMusic</string>
-    <string name="help_build_lyrics_database_description">Wyślij swoje zapisane teksty do bazy danych tekstów piosenek SimpMusic</string>
     <string name="customactivityoncrash_error_activity_close_app">Zamknij aplikację</string>
     <string name="customactivityoncrash_error_activity_error_details">Opis błędu</string>
     <string name="customactivityoncrash_error_activity_error_details_title">Opis błędu</string>
@@ -309,7 +306,6 @@
     <string name="older_first">Najpierw starsze</string>
     <string name="newer_first">Najpierw nowsze</string>
     <string name="added_date">Dodana data</string>
-    <string name="credit_app">Prosta aplikacja muzyczna wykorzystująca YouTube Music jako backend\n\nSimpMusic to projekt open source służący do strumieniowego przesyłania muzyki z serwisów YouTube i YouTube Music bez reklam i śledzenia. SimpMusic oferuje wiele funkcji:\n\n - Strumieniowe przesyłanie muzyki \n - Zsynchronizowane teksty piosenek\n - Personalizację danych\n - itp. \n\nSimpMusic jest zawsze bezpłatny i nie zawiera reklam\n\nStworzony z ❤️ przez Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="issue_tracker">Lista problemow</string>
     <string name="featured_playlists">Polecane playlisty</string>
     <string name="featured_inArtist">Polecane</string>
@@ -494,7 +490,6 @@
     <string name="loading">Ładowanie</string>
     <string name="updating">Aktualizowanie</string>
     <string name="go_to_log_in_page">Przejdź do strony logowania</string>
-    <string name="log_in_warning">YouTube Music wymaga teraz zalogowania się do strumieniowania muzyki. Instancja Piped może również przestać działać. Należy zalogować się do YouTube, aby uzyskać lepsze doświadczenia z SimpMusic.</string>
     <string name="spotify_canvas_cache">Pamięć podręczna Spotify Canvas</string>
     <string name="clear_canvas_cache">Wyczyść pamięć podręczną Canvas</string>
     <string name="listening_history">Historia odtwarzania</string>
@@ -544,12 +539,9 @@
     <string name="other_version">Inne wersje</string>
     <string name="later">Później</string>
     <string name="give_a_star">Daj gwiazdkę</string>
-    <string name="enjoying_simpmusic">Ciesz się SimpMusic</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Jeśli lubisz używać SimpMusic, zostaw gwiazdkę na GitHub lub zostaw recenzję na</string>
     <string name="if_you_love_my_work_consider">"Jeśli kochasz moją pracę, rozważ "</string>
     <string name="buying_me_a_coffee">postawienie mi kawy.</string>
     <string name="footguns_promo_title">Każda pułapka, do której wpadłem</string>
-    <string name="footguns_promo_message">Praca nad SimpMusic kosztowała mnie wiele bezsennych nocy spędzonych na zmaganiach z pułapkami języka Kotlin i biblioteki Compose, o których żadna dokumentacja mnie nie ostrzegła. Wszystkie z nich opisałem w artykule „kotlin-footguns”, żebyście nie musieli tracić czasu w ten sam sposób. Jeśli dzięki temu zaoszczędzicie choćby jedną noc, gwiazdka będzie dla mnie bardzo ważna.</string>
     <string name="fade_audio_effect">Efekt zanikania dźwięku</string>
     <string name="disabled">Wyłącz</string>
     <string name="fade_audio_effect_duration">Czas trwania efektu audio (ms) (Ustaw na 0 aby wyłączyć)</string>
@@ -629,7 +621,7 @@
     <string name="backup_downloaded">Utwórz kopię zapasową pobranych danych</string>
     <string name="backup_downloaded_description">Utwórz kopię zapasową wszystkich pobranych utworów</string>
     <string name="auto_backup">Automatyczna kopia zapasowa</string>
-    <string name="auto_backup_description">Automatycznie wykonaj kopię zapasową swoich danych do folderu Pobrane/SimpMusic</string>
+    <string name="auto_backup_description">Automatycznie wykonaj kopię zapasową swoich danych do folderu Pobrane/Bunyu Audio</string>
     <string name="backup_frequency">Częstotliwość kopii zapasowych</string>
     <string name="daily">Codziennie</string>
     <string name="weekly">Tygodniowo</string>
@@ -813,7 +805,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importuj playlisty</string>
     <string name="import_playlists_from_other_apps">Importuj playlisty z innej aplikacji</string>
-    <string name="import_data_intro">Import wprowadza playlisty skonwertowane ze Spotify, Apple Music lub innego klienta YT Music, w tym playlisty i albumy z linku do Spotify lub Apple Music.\nNarzędzie do konwersji: https://www.simpmusic.org/tools\nW SimpMusic można importować tylko pliki playlist w naszym własnym formacie</string>
     <string name="import_reading_file">Odczytywanie pliku...</string>
     <string name="import_progress_matching">Wyszukiwanie utworów w YouTube Music: %1$d z %2$d</string>
     <string name="import_progress_songs">​%1$d z %2$d utworów</string>
@@ -821,7 +812,7 @@
     <string name="import_result_not_found">Nie znaleziono %1$d utworów w YouTube Music, więc zostały pominięte.</string>
     <string name="import_result_skipped">%1$d pozycje zostały pominięte, ponieważ w pliku brakowało odpowiadającego im utworu.</string>
     <string name="import_failed">Import nie powiódł się</string>
-    <string name="import_invalid_file">Ten plik nie jest prawidłowym plikiem importu SimpMusic. Najpierw skonwertuj swoją bibliotekę na simpmusic.org.</string>
+
     <string name="analytics">​Analityka</string>
     <string name="select_all">Zaznacz wszystko</string>
     <string name="n_selected">Zaznaczono: %1$d</string>
@@ -877,7 +868,7 @@
     <string name="lt_room_code_incomplete">Wpisz kod pokoju: %1$d liter i cyfr</string>
     <string name="lt_show_qr">Pokaż kod QR</string>
     <string name="lt_qr_title">Zeskanuj, aby dołączyć</string>
-    <string name="lt_qr_desc">Zeskanuj go w Bunyu Audio albo aparatem telefonu, na którym jest zainstalowane SimpMusic. Wszyscy muszą być na tym samym serwerze.</string>
+    <string name="lt_qr_desc">Zeskanuj go w Bunyu Audio albo aparatem telefonu, na którym jest zainstalowane Bunyu Audio. Wszyscy muszą być na tym samym serwerze.</string>
     <string name="lt_scan_qr">Skanuj kod QR</string>
     <string name="lt_scan_qr_image">Odczytaj kod QR z obrazu</string>
     <string name="lt_scan_hint">Skieruj aparat na kod QR pokoju</string>
@@ -1059,7 +1050,6 @@
     <string name="library_sync_logins_waiting">Czekam, aż %1$s zaakceptuje. Potwierdź na komputerze.</string>
     <string name="library_sync_logins_declined">%1$s nie zaakceptował danych logowania.</string>
     <string name="modified_build_title">Nieoficjalna aplikacja</string>
-    <string name="modified_build_message">Używasz nieoficjalnej kopii SimpMusic, która została zmodyfikowana lub przepakowana przez kogoś innego. Nie można jej używać. Pobierz oficjalną wersję ze strony simpmusic.org.</string>
     <string name="taste_title">Jaki jest Twój gust muzyczny?</string>
     <string name="taste_invite">Pozwól sztucznej inteligencji przeanalizować Twoje odsłuchy z ostatnich 12 miesięcy i przedstawić Ci wyniki.</string>
     <string name="taste_loading_title">Odczytywanie Twojego gustu muzycznego...</string>

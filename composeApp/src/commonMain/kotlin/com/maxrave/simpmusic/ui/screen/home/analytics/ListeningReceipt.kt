@@ -1,3 +1,4 @@
+// Modified for Bunyu Audio.
 /*
  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
  * Copyright (C) 2023-present maxrave-dev and contributors
@@ -133,7 +134,7 @@ internal fun ShareReceiptSheet(
     ShareImageSheet(
         title = stringResource(Res.string.receipt_share_title),
         seedColor = seedColor,
-        fileNamePrefix = "SimpMusic_receipt",
+        fileNamePrefix = "BunyuAudio_receipt",
         onDismiss = onDismiss,
     ) { captureModifier ->
         // The shadow sits outside the captured node: it belongs to the sheet, not to the image.
@@ -296,7 +297,7 @@ private fun ListeningReceiptPaper(
                 .padding(start = 20.dp, top = 40.dp, end = 20.dp, bottom = 16.dp),
     ) {
         Text(
-            text = "SIMPMUSIC",
+            text = "BUNYU AUDIO",
             modifier = Modifier.fillMaxWidth(),
             style =
                 TextStyle(
@@ -376,11 +377,6 @@ private fun ListeningReceiptPaper(
         Barcode(
             seed = receipt.seed,
             modifier = Modifier.align(Alignment.CenterHorizontally).padding(top = 10.dp, bottom = 4.dp),
-        )
-        Text(
-            text = "simpmusic.org",
-            modifier = Modifier.fillMaxWidth(),
-            style = mono.copy(fontSize = 14.sp, lineHeight = 18.sp, textAlign = TextAlign.Center),
         )
     }
 }

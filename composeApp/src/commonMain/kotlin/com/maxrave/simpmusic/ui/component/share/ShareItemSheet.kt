@@ -1,3 +1,4 @@
+// Modified for Bunyu Audio.
 /*
  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
  * Copyright (C) 2023-present maxrave-dev and contributors
@@ -118,7 +119,7 @@ fun ShareItemSheet(
     ShareImageSheet(
         title = stringResource(Res.string.share_as_image),
         seedColor = seedColor,
-        fileNamePrefix = "SimpMusic_share",
+        fileNamePrefix = "BunyuAudio_share",
         onDismiss = onDismiss,
         belowImage = { content ->
             ShareLyricsPalette(

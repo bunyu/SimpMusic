@@ -1,3 +1,4 @@
+// Modified for Bunyu Audio.
 /*
  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
  * Copyright (C) 2023-present maxrave-dev and contributors
@@ -228,7 +229,7 @@ internal suspend fun exportLog(chooserTitle: String): Boolean {
         withContext(Dispatchers.IO) {
             runCatching {
                 buildString {
-                    appendLine("SimpMusic ${VersionManager.getVersionName()} · ${getPlatform().osName()}")
+                    appendLine("Bunyu Audio ${VersionManager.getVersionName()} · ${getPlatform().osName()}")
                     for (name in listOf(Logger.APP_LOG, Logger.ERROR_LOG)) {
                         appendLine()
                         appendLine("===== $name.log =====")

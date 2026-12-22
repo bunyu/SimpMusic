@@ -1,3 +1,4 @@
+// Modified for Bunyu Audio.
 /*
  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
  * Copyright (C) 2023-present maxrave-dev and contributors
@@ -395,7 +396,7 @@ private fun PosterSignature(wrapped: WrappedYear) {
             Text(
                 // A brand name, not copy — it is spelled this way in every language, exactly as
                 // the lyrics share card spells it, and set in the same muted weight it uses there.
-                text = "SimpMusic",
+                text = "Bunyu Audio",
                 style = MaterialTheme.typography.bodySmall,
             )
         }

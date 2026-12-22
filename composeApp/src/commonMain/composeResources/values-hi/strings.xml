@@ -146,7 +146,6 @@
     <string name="developer_blog">डेवलपर ब्लॉग</string>
     <string name="developer_blog_tagline">डेव नोट्स, ट्यूटोरियल और पर्दे के पीछे की बातें पढ़ें</string>
     <string name="blog_promo_title">डेवलपर की ओर से कुछ नया</string>
-    <string name="blog_promo_message">मैंने अभी simpmusic.org पर SimpMusic ब्लॉग शुरू किया है — SimpMusic के पीछे की कहानी, म्यूज़िक-टेक पर गहराई से लेख और इंजीनियरिंग नोट्स। अगर आप उत्सुक हैं तो ज़रूर पढ़ें ✨</string>
     <string name="visit_blog">ब्लॉग पर जाएँ</string>
     <string name="paypal">पेयपाल</string>
     <string name="title">शीर्षक</string>
@@ -233,8 +232,6 @@
     <string name="skip_sponsor_part_of_video">वीडियो के प्रायोजक भाग को छोड़ें</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">एक अप्रत्याशित त्रुटि हुई। क्षमा करें।</string>
     <string name="customactivityoncrash_error_activity_restart_app">ऐप पुनः प्रारंभ करें</string>
-    <string name="help_build_lyrics_database">सिम्पम्यूजिक गीत को गीत डेटाबेस बनाने में सहायता करें</string>
-    <string name="help_build_lyrics_database_description">अपने सहेजे गए गीत सिम्पम्यूजिक गीत डेटाबेस में भेजें</string>
     <string name="customactivityoncrash_error_activity_close_app">ऐप बंद करें</string>
     <string name="customactivityoncrash_error_activity_error_details">त्रुटि विवरण</string>
     <string name="customactivityoncrash_error_activity_error_details_title">त्रुटि विवरण</string>
@@ -305,7 +302,6 @@
     <string name="older_first">पुराने पहले</string>
     <string name="newer_first">नए पहले</string>
     <string name="added_date">जोड़ने की तिथि</string>
-    <string name="credit_app">बैकएंड के लिए YouTube Music का उपयोग करने वाला एक सरल संगीत ऐप \n\nSimpMusic YouTube और YouTube Music से बिना विज्ञापनों और ट्रैकिंग के संगीत स्ट्रीम करने के लिए एक ओपन सोर्स प्रोजेक्ट है। SimpMusic कई सुविधाएं प्रदान करता है:\n\n - संगीत स्ट्रीमिंग \n - सिंक किए गए गाने के बोल\n - व्यक्तिगत डेटा\n - और बहुत कुछ… \n\nSimpMusic हमेशा मुफ्त और बिना विज्ञापनों के है\n\nतुआन मिन्ह न्गुयेन डक (maxrave-dev) द्वारा ❤️ से बनाया गया</string>
     <string name="issue_tracker">समस्या ट्रैकर</string>
     <string name="featured_playlists">विशेष प्लेलिस्ट</string>
     <string name="featured_inArtist">पर प्रदर्शित</string>
@@ -488,7 +484,6 @@
     <string name="loading">लोड हो रहा है</string>
     <string name="updating">अपडेट हो रहा है</string>
     <string name="go_to_log_in_page">लॉग इन पेज पर जाएं</string>
-    <string name="log_in_warning">अब YouTube Music को संगीत स्ट्रीम करने के लिए आपको लॉग इन करने की आवश्यकता है, Piped इंस्टेंस कभी-कभी काम नहीं कर सकता है। आपको SimpMusic के साथ बेहतर अनुभव प्राप्त करने के लिए YouTube में लॉग इन करना चाहिए।</string>
     <string name="spotify_canvas_cache">स्पॉटिफाए कैनवास कैश</string>
     <string name="clear_canvas_cache">कैनवास कैश साफ़ करें</string>
     <string name="listening_history">सुनने का इतिहास</string>
@@ -538,12 +533,9 @@
     <string name="other_version">अन्य वर्ज़न</string>
     <string name="later">बाद में</string>
     <string name="give_a_star">एक सितारा दें</string>
-    <string name="enjoying_simpmusic">सिम्पम्यूजिक का आनंद ले रहे हैं</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">यदि आपको सिम्पम्यूजिक का उपयोग करना अच्छा लगता है, तो गिटहब पर सिम्पम्यूजिक को स्टार करें या समीक्षा लिखें</string>
     <string name="if_you_love_my_work_consider">"अगर आपको मेरा काम पसंद आए, तो "</string>
     <string name="buying_me_a_coffee">मुझे एक कॉफ़ी देकर समर्थन करें।</string>
     <string name="footguns_promo_title">हर वह जाल जिसमें मैं फँसा</string>
-    <string name="footguns_promo_message">SimpMusic बनाते हुए Kotlin और Compose के ऐसे जालों में मेरी कई रातें गईं, जिनके बारे में किसी दस्तावेज़ ने चेताया नहीं था। मैंने वे सब kotlin-footguns में लिख दिए, ताकि आपकी वैसी रातें न जाएँ। अगर इससे आपकी एक रात भी बचे, तो एक स्टार मेरे लिए बहुत मायने रखेगा।</string>
     <string name="fade_audio_effect">ऑडियो प्रभाव फीका करें</string>
     <string name="disabled">अक्षम करें</string>
     <string name="fade_audio_effect_duration">फीका ऑडियो प्रभाव अवधि (एमएस) (अक्षम करने के लिए 0 पर सेट करें)</string>
@@ -623,7 +615,7 @@
     <string name="backup_downloaded">डाउनलोड किए गए डेटा का बैकअप लें</string>
     <string name="backup_downloaded_description">सभी डाउनलोड किए गए गानों के डेटा का बैकअप लें</string>
     <string name="auto_backup">ऑटो बैकअप</string>
-    <string name="auto_backup_description">अपना डेटा Downloads/SimpMusic फ़ोल्डर में अपने-आप बैकअप करें</string>
+    <string name="auto_backup_description">अपना डेटा Downloads फ़ोल्डर में अपने-आप बैकअप करें</string>
     <string name="backup_frequency">बैकअप की आवृत्ति</string>
     <string name="daily">रोज़</string>
     <string name="weekly">साप्ताहिक</string>
@@ -807,7 +799,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">प्लेलिस्ट इम्पोर्ट करें</string>
     <string name="import_playlists_from_other_apps">किसी दूसरे ऐप से प्लेलिस्ट इम्पोर्ट करें</string>
-    <string name="import_data_intro">इम्पोर्ट से Spotify, Apple Music या किसी दूसरे YT Music क्लाइंट ऐप से बदली गई प्लेलिस्ट आती हैं, जिनमें Spotify या Apple Music लिंक से प्लेलिस्ट और एल्बम भी शामिल हैं।\nबदलने का टूल: https://www.simpmusic.org/tools\nSimpMusic में सिर्फ़ हमारे अपने फ़ॉर्मैट की प्लेलिस्ट फ़ाइलें इम्पोर्ट की जा सकती हैं</string>
     <string name="import_reading_file">फ़ाइल पढ़ी जा रही है…</string>
     <string name="import_progress_matching">YouTube Music पर गाने खोजे जा रहे हैं: %2$d में से %1$d</string>
     <string name="import_progress_songs">%2$d में से %1$d गाने</string>
@@ -815,7 +806,7 @@
     <string name="import_result_not_found">%1$d गाने YouTube Music पर नहीं मिले और छोड़ दिए गए।</string>
     <string name="import_result_skipped">%1$d प्रविष्टियाँ छोड़ी गईं क्योंकि उनका गाना फ़ाइल में नहीं था।</string>
     <string name="import_failed">इम्पोर्ट विफल रहा</string>
-    <string name="import_invalid_file">यह फ़ाइल मान्य Bunyu Audio इम्पोर्ट फ़ाइल नहीं है। पहले simpmusic.org पर अपनी लाइब्रेरी कन्वर्ट करें।</string>
+
     <string name="analytics">आँकड़े</string>
     <string name="select_all">सभी चुनें</string>
     <string name="n_selected">%1$d चुने गए</string>
@@ -1052,7 +1043,6 @@
     <string name="library_sync_logins_waiting">%1$s के स्वीकार करने का इंतज़ार। कंप्यूटर पर पुष्टि करें।</string>
     <string name="library_sync_logins_declined">%1$s ने साइन-इन स्वीकार नहीं किए।</string>
     <string name="modified_build_title">अनौपचारिक ऐप</string>
-    <string name="modified_build_message">आप SimpMusic की एक अनौपचारिक कॉपी इस्तेमाल कर रहे हैं जिसे किसी और ने बदला या दोबारा पैक किया है। इसका इस्तेमाल नहीं किया जा सकता। आधिकारिक संस्करण simpmusic.org से डाउनलोड करें।</string>
     <string name="taste_title">आपका संगीत का स्वाद कैसा है?</string>
     <string name="taste_invite">AI को आपके पिछले 12 महीनों की सुनवाई पढ़कर बताने दें।</string>
     <string name="taste_loading_title">आपका संगीत स्वाद पढ़ा जा रहा है…</string>

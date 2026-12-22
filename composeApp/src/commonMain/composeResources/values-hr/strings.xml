@@ -148,7 +148,6 @@
     <string name="developer_blog">Developer Blog</string>
     <string name="developer_blog_tagline">Read dev notes, tutorials &amp; behind-the-scenes</string>
     <string name="blog_promo_title">Something new from the dev</string>
-    <string name="blog_promo_message">Upravo sam pokrenuo SimpMusic blog na simpmusic.org — dijelim priču iza SimpMusica, detaljne tekstove o glazbenoj tehnologiji i inženjerske bilješke. Pročitaj ako te zanima ✨</string>
     <string name="visit_blog">Visit blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Title</string>
@@ -235,8 +234,6 @@
     <string name="skip_sponsor_part_of_video">Skip sponsor part of video</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">An unexpected error occurred. Sorry for the inconvenience.</string>
     <string name="customactivityoncrash_error_activity_restart_app">Restart app</string>
-    <string name="help_build_lyrics_database">Help SimpMusic lyrics build the lyrics database</string>
-    <string name="help_build_lyrics_database_description">Send your saved lyrics to SimpMusic lyrics's database</string>
     <string name="customactivityoncrash_error_activity_close_app">Zatvori app</string>
     <string name="customactivityoncrash_error_activity_error_details">Pogreška details</string>
     <string name="customactivityoncrash_error_activity_error_details_title">Pogreška details</string>
@@ -307,7 +304,6 @@
     <string name="older_first">Older First</string>
     <string name="newer_first">Nevoer First</string>
     <string name="added_date">Dodajed date</string>
-    <string name="credit_app">A simple music app using YouTube Music for backend \n\nSimpMusic is an open source project to stream music from YouTube and YouTube Music without ads and tracking. SimpMusic provides many features:\n\n - Streaming music \n - Synced lyrics\n - Personalize data\n - etc… \n\nSimpMusic is always free and no ads\n\nBuild with ❤️ from Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="issue_tracker">Issue Tracker</string>
     <string name="featured_playlists">Featured Popisi za reprodukciju</string>
     <string name="featured_inArtist">Featured on</string>
@@ -491,7 +487,6 @@
     <string name="loading">Učitavanje</string>
     <string name="updating">Ažuriranje</string>
     <string name="go_to_log_in_page">Go to log in page</string>
-    <string name="log_in_warning">YouTube Music now requires you to log in to stream music, Piped Instance sometime can't work too. You should log in to YouTube to get better experience with SimpMusic.</string>
     <string name="spotify_canvas_cache">Spotify Canvas Cache</string>
     <string name="clear_canvas_cache">Obriši canvas cache</string>
     <string name="listening_history">Listening history</string>
@@ -541,12 +536,9 @@
     <string name="other_version">Other version</string>
     <string name="later">Later</string>
     <string name="give_a_star">Give a star</string>
-    <string name="enjoying_simpmusic">Enjoying SimpMusic</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">If you enjoy using SimpMusic, star SimpMusic on GitHub or leave a review on</string>
     <string name="if_you_love_my_work_consider">"If you love my work, consider "</string>
     <string name="buying_me_a_coffee">buying me a coffee.</string>
     <string name="footguns_promo_title">Every trap I fell into</string>
-    <string name="footguns_promo_message">SimpMusic cost me a lot of nights on Kotlin and Compose traps that no doc ever warned me about. I wrote every one of them down in kotlin-footguns, so you don't lose the same nights. If it saves even one of yours, a star would mean a lot to me.</string>
     <string name="fade_audio_effect">Fade audio effect</string>
     <string name="disabled">Onemogući</string>
     <string name="fade_audio_effect_duration">Fade audio effect duration (ms) (Set to 0 for disable)</string>
@@ -626,7 +618,7 @@
     <string name="backup_downloaded">Natragup downloaded data</string>
     <string name="backup_downloaded_description">Natragup all downloaded songs's data</string>
     <string name="auto_backup">Automatski backup</string>
-    <string name="auto_backup_description">Automatskimatically backup your data to Preuzmis/SimpMusic folder</string>
+    <string name="auto_backup_description">Automatskimatically backup your data to Preuzmis/Bunyu Audio folder</string>
     <string name="backup_frequency">Natragup frequency</string>
     <string name="daily">Dnevno</string>
     <string name="weekly">Tjedno</string>
@@ -692,7 +684,7 @@
     <string name="lastfm_paste_callback_title">Did not come back automatically?</string>
     <string name="lastfm_paste_callback_hint">Paste the link your browser was redirected to</string>
     <string name="lastfm_paste_callback_confirm">Nastavi with this link</string>
-    <string name="discord_login_step_1">Otvori Discord i dopusti SimpMusicu da prikazuje što slušaš.</string>
+    <string name="discord_login_step_1">Otvori Discord i dopusti Bunyu Audiou da prikazuje što slušaš.</string>
     <string name="discord_login_step_2">Bunyu Audio će se sam ponovno otvoriti kad to dopustiš.</string>
     <string name="discord_open_authorize_page">Otvori Discord</string>
     <string name="discord_login_failed">Prijava na Discord nije uspjela. Pokušaj ponovno.</string>
@@ -810,7 +802,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Import playlists</string>
     <string name="import_playlists_from_other_apps">Import playlists from another app</string>
-    <string name="import_data_intro">Uvoz donosi popise za reprodukciju pretvorene iz Spotifyja, Apple Musica ili druge YT Music klijentske aplikacije, uključujući popise i albume s poveznice na Spotify ili Apple Music.\nAlat za pretvorbu: https://www.simpmusic.org/tools\nU SimpMusic se mogu uvesti samo datoteke popisa za reprodukciju u našem vlastitom formatu</string>
     <string name="import_reading_file">Reading file…</string>
     <string name="import_progress_matching">Traženje pjesama na YouTube Musicu: %1$d od %2$d</string>
     <string name="import_progress_songs">%1$d of %2$d songs</string>
@@ -818,7 +809,7 @@
     <string name="import_result_not_found">%1$d pjesama nije pronađeno na YouTube Musicu pa su izostavljene.</string>
     <string name="import_result_skipped">%1$d entries were skipped because their song was missing from the file.</string>
     <string name="import_failed">Import failed</string>
-    <string name="import_invalid_file">This file is not a valid Bunyu Audio import file. Convert your library at simpmusic.org first.</string>
+
     <string name="analytics">Analytics</string>
     <string name="select_all">Select all</string>
     <string name="n_selected">%1$d selected</string>
@@ -874,7 +865,7 @@
     <string name="lt_room_code_incomplete">Unesi kôd sobe, %1$d slova i brojki</string>
     <string name="lt_show_qr">Prikaži QR kôd</string>
     <string name="lt_qr_title">Skeniraj za pridruživanje</string>
-    <string name="lt_qr_desc">Skeniraj ga u SimpMusicu ili aplikacijom kamere na telefonu na kojem je instaliran SimpMusic. Svi moraju biti na istom poslužitelju.</string>
+    <string name="lt_qr_desc">Skeniraj ga u Bunyu Audiou ili aplikacijom kamere na telefonu na kojem je instaliran Bunyu Audio. Svi moraju biti na istom poslužitelju.</string>
     <string name="lt_scan_qr">Skeniraj QR kôd</string>
     <string name="lt_scan_qr_image">Pročitaj QR kôd sa slike</string>
     <string name="lt_scan_hint">Usmjeri kameru prema QR kôdu sobe</string>
@@ -972,7 +963,7 @@
     <string name="month_full_dec">December</string>
     <string name="login_sync_section">Uređaji</string>
     <string name="login_sync_desktop_title">Prijava s telefona</string>
-    <string name="login_sync_desktop_description">Skeniraj QR kôd SimpMusicom na Androidu da preneseš svoje prijave ovamo</string>
+    <string name="login_sync_desktop_description">Skeniraj QR kôd Bunyu Audioom na Androidu da preneseš svoje prijave ovamo</string>
     <string name="login_sync_android_title">Pošalji prijave na računalo</string>
     <string name="login_sync_android_description">Skeniraj QR kôd koji Bunyu Audio prikazuje na tvom računalu</string>
     <string name="login_sync_desktop_instructions">Na telefonu otvori Bunyu Audio → Postavke → %1$s, zatim skeniraj ovaj kôd.</string>
@@ -1056,7 +1047,6 @@
     <string name="library_sync_logins_waiting">Čeka se da %1$s prihvati. Potvrdi na računalu.</string>
     <string name="library_sync_logins_declined">%1$s nije prihvatio prijave.</string>
     <string name="modified_build_title">Neslužbena aplikacija</string>
-    <string name="modified_build_message">Koristiš neslužbenu kopiju SimpMusica koju je netko drugi izmijenio ili ponovno zapakirao. Ne može se koristiti. Preuzmi službenu verziju sa simpmusic.org.</string>
     <string name="taste_title">Kakav je tvoj glazbeni ukus?</string>
     <string name="taste_invite">Neka umjetna inteligencija pročita tvoje slušanje u zadnjih 12 mjeseci i kaže ti.</string>
     <string name="taste_loading_title">Čitam tvoj glazbeni ukus…</string>
@@ -1072,7 +1062,7 @@
     <string name="taste_regenerate">Ponovno stvori</string>
     <string name="taste_share_title">Podijeli svoj glazbeni ukus</string>
     <string name="taste_card_title">Moj glazbeni ukus</string>
-    <string name="taste_card_subtitle">12 mjeseci na SimpMusicu</string>
+    <string name="taste_card_subtitle">12 mjeseci na Bunyu Audiou</string>
     <string name="receipt_open">Račun slušanja</string>
     <string name="receipt_share_title">Podijeli svoj račun</string>
     <string name="receipt_order">Narudžba br. %1$s za %2$s</string>
@@ -1172,7 +1162,7 @@
     <string name="recognize_listening">Slušanje…</string>
     <string name="recognize_listening_hint">Drži telefon blizu glazbe</string>
     <string name="recognize_identifying">Prepoznavanje…</string>
-    <string name="recognize_find">Pronađi u SimpMusicu</string>
+    <string name="recognize_find">Pronađi u Bunyu Audiou</string>
     <string name="recognize_listen_again">Slušaj ponovno</string>
     <string name="recognize_no_match">Nije pronađeno podudaranje</string>
     <string name="recognize_no_match_hint">Pokušaj ponovno bliže glazbi</string>

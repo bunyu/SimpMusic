@@ -146,7 +146,6 @@
     <string name="developer_blog">Utvecklarblogg</string>
     <string name="developer_blog_tagline">Läs utvecklarens anteckningar, guider och berättelser om arbetet bakom kulisserna</string>
     <string name="blog_promo_title">Nytt från utvecklaren</string>
-    <string name="blog_promo_message">Jag har precis startat SimpMusic-bloggen på simpmusic.org. Där berättar jag om hur SimpMusic kom till, fördjupar mig i musikteknik och delar anteckningar från utvecklingen. Ta en titt om du är nyfiken ✨</string>
     <string name="visit_blog">Besök bloggen</string>
     <string name="paypal">PayPal</string>
     <string name="title">Titel</string>
@@ -233,8 +232,6 @@
     <string name="skip_sponsor_part_of_video">Hoppa över sponsrade avsnitt i videon</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">Ett oväntat fel inträffade. Vi beklagar besväret.</string>
     <string name="customactivityoncrash_error_activity_restart_app">Starta om appen</string>
-    <string name="help_build_lyrics_database">Hjälp till att bygga upp SimpMusics låttextdatabas</string>
-    <string name="help_build_lyrics_database_description">Skicka dina sparade låttexter till SimpMusics låttextdatabas</string>
     <string name="customactivityoncrash_error_activity_close_app">Stäng appen</string>
     <string name="customactivityoncrash_error_activity_error_details">Information om felet</string>
     <string name="customactivityoncrash_error_activity_error_details_title">Information om felet</string>
@@ -286,7 +283,7 @@
     <string name="email">E-post</string>
     <string name="password">Lösenord</string>
     <string name="please_enter_your_email_and_password">Ange din e-postadress och ditt lösenord</string>
-    <string name="translation_language_message">Ange språkkoden (t.ex. en) med två bokstäver. Lämna fältet tomt om du vill använda samma språk som i SimpMusic.</string>
+    <string name="translation_language_message">Ange språkkoden (t.ex. en) med två bokstäver. Lämna fältet tomt om du vill använda samma språk som i Bunyu Audio.</string>
     <string name="invalid_language_code">Ogiltig språkkod</string>
     <string name="lyrics_provider_youtube">Låttexter tillhandahålls av YouTube</string>
     <string name="lyrics_provider_betterlyrics">Låttexter tillhandahålls av BetterLyrics</string>
@@ -305,7 +302,6 @@
     <string name="older_first">Äldst först</string>
     <string name="newer_first">Nyast först</string>
     <string name="added_date">Datum då den lades till</string>
-    <string name="credit_app">En enkel musikapp som använder YouTube Music som datakälla \n\nSimpMusic är ett projekt med öppen källkod för att strömma musik från YouTube och YouTube Music utan annonser och spårning. SimpMusic har många funktioner:\n\n - Strömma musik \n - Synkroniserade låttexter\n - Personanpassade data\n - med mera … \n\nSimpMusic är alltid gratis och utan annonser\n\nSkapad med ❤️ av Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="issue_tracker">Ärendehantering</string>
     <string name="featured_playlists">Utvalda spellistor</string>
     <string name="featured_inArtist">Medverkar på</string>
@@ -488,7 +484,6 @@
     <string name="loading">Läser in</string>
     <string name="updating">Uppdaterar</string>
     <string name="go_to_log_in_page">Gå till inloggningssidan</string>
-    <string name="log_in_warning">YouTube Music kräver nu att du loggar in för att strömma musik. Ibland fungerar inte heller Piped-instanserna. Vi rekommenderar att du loggar in på YouTube för att SimpMusic ska fungera bättre.</string>
     <string name="spotify_canvas_cache">Cache för Spotify Canvas</string>
     <string name="clear_canvas_cache">Rensa cachen för Canvas</string>
     <string name="listening_history">Lyssningshistorik</string>
@@ -538,12 +533,9 @@
     <string name="other_version">Annan version</string>
     <string name="later">Senare</string>
     <string name="give_a_star">Ge en stjärna</string>
-    <string name="enjoying_simpmusic">Gillar du SimpMusic?</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Om du gillar SimpMusic kan du ge projektet en stjärna på GitHub eller lämna en recension på</string>
     <string name="if_you_love_my_work_consider">"Om du uppskattar mitt arbete kan du överväga att "</string>
     <string name="buying_me_a_coffee">bjuda mig på en kaffe.</string>
     <string name="footguns_promo_title">Alla fallgropar jag hamnade i</string>
-    <string name="footguns_promo_message">När jag utvecklade SimpMusic gick många nätter åt till att lösa problem i Kotlin och Compose som ingen dokumentation varnade för. Jag har samlat dem i kotlin-footguns så att du slipper fastna i samma fallgropar. Om det sparar dig så mycket som en enda natt skulle en stjärna betyda mycket för mig.</string>
     <string name="fade_audio_effect">Toningseffekt för ljud</string>
     <string name="disabled">Inaktivera</string>
     <string name="fade_audio_effect_duration">Toningens längd i millisekunder (0 stänger av effekten)</string>
@@ -623,7 +615,7 @@
     <string name="backup_downloaded">Säkerhetskopiera hämtade data</string>
     <string name="backup_downloaded_description">Säkerhetskopiera data för alla hämtade låtar</string>
     <string name="auto_backup">Automatisk säkerhetskopiering</string>
-    <string name="auto_backup_description">Säkerhetskopiera dina data automatiskt till mappen Downloads/SimpMusic</string>
+    <string name="auto_backup_description">Säkerhetskopiera dina data automatiskt till mappen Downloads</string>
     <string name="backup_frequency">Intervall för säkerhetskopiering</string>
     <string name="daily">Dagligen</string>
     <string name="weekly">Varje vecka</string>
@@ -807,7 +799,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Importera spellistor</string>
     <string name="import_playlists_from_other_apps">Importera spellistor från en annan app</string>
-    <string name="import_data_intro">Du kan importera spellistor som konverterats från Spotify, Apple Music eller en annan YouTube Music-klient, inklusive spellistor och album från en Spotify- eller Apple Music-länk.\nKonverteringsverktyg: https://www.simpmusic.org/tools\nI SimpMusic kan bara spellistfiler i vårt eget format importeras</string>
     <string name="import_reading_file">Läser filen…</string>
     <string name="import_progress_matching">Söker efter låtar på YouTube Music: %1$d av %2$d</string>
     <string name="import_progress_songs">Låtar: %1$d av %2$d</string>
@@ -815,7 +806,7 @@
     <string name="import_result_not_found">%1$d låtar hittades inte på YouTube Music och utelämnades.</string>
     <string name="import_result_skipped">Poster som hoppades över eftersom motsvarande låt saknades i filen: %1$d.</string>
     <string name="import_failed">Importen misslyckades</string>
-    <string name="import_invalid_file">Filen är inte en giltig Bunyu Audio-importfil. Konvertera först ditt bibliotek på simpmusic.org.</string>
+
     <string name="analytics">Statistik</string>
     <string name="select_all">Markera alla</string>
     <string name="n_selected">Markerade: %1$d</string>
@@ -878,7 +869,7 @@
     <string name="lt_scan_not_a_room">Den QR-koden hör inte till något rum i Lyssna tillsammans</string>
     <string name="lt_scan_unreadable">Ingen QR-kod för Lyssna tillsammans hittades i bilden</string>
     <string name="lt_scan_camera_needed">Bunyu Audio använder kameran bara för att skanna rummets QR-kod.</string>
-    <string name="lt_scan_camera_blocked">Kameraåtkomst är avstängd för SimpMusic. Slå på den i Inställningar för att skanna koden.</string>
+    <string name="lt_scan_camera_blocked">Kameraåtkomst är avstängd för Bunyu Audio. Slå på den i Inställningar för att skanna koden.</string>
     <string name="lt_already_in_room">Lämna det här rummet innan du går med i ett annat</string>
     <string name="share_lyrics">Dela låttext</string>
     <string name="share_lyrics_select_title">Markera rader</string>
@@ -993,7 +984,7 @@
     <string name="login_sync_nothing_signed_in">Du är inte inloggad på någon tjänst ännu.</string>
     <string name="login_sync_camera_needed">Bunyu Audio använder kameran enbart för att skanna koden som visas på datorn.</string>
     <string name="login_sync_allow_camera">Tillåt kameraåtkomst</string>
-    <string name="login_sync_camera_blocked">Kameraåtkomst är avstängd för SimpMusic. Aktivera den i inställningarna för att skanna koden.</string>
+    <string name="login_sync_camera_blocked">Kameraåtkomst är avstängd för Bunyu Audio. Aktivera den i inställningarna för att skanna koden.</string>
     <string name="login_sync_open_settings">Öppna inställningarna</string>
     <string name="login_sync_no_camera">Ingen kamera är tillgänglig för att skanna koden.</string>
     <string name="login_sync_unreachable">Det gick inte att nå datorn. Kontrollera att telefonen och datorn är anslutna till samma lokala nätverk eller samma Tailscale-nätverk och försök igen.</string>
@@ -1053,7 +1044,6 @@
     <string name="library_sync_logins_waiting">Väntar på att %1$s ska godkänna. Bekräfta på datorn.</string>
     <string name="library_sync_logins_declined">%1$s godkände inte inloggningarna.</string>
     <string name="modified_build_title">Inofficiell app</string>
-    <string name="modified_build_message">Du använder en inofficiell kopia av SimpMusic som har ändrats eller paketerats om av någon annan. Den kan inte användas. Hämta den officiella versionen från simpmusic.org.</string>
     <string name="taste_title">Vilken musiksmak har du?</string>
     <string name="taste_invite">Låt AI analysera vad du har lyssnat på de senaste 12 månaderna och ge dig svaret.</string>
     <string name="taste_loading_title">Analyserar din musiksmak…</string>

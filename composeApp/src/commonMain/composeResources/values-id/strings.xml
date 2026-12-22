@@ -144,7 +144,6 @@
     <string name="developer_blog">Blog Pengembang</string>
     <string name="developer_blog_tagline">Baca catatan pengembang, tutorial &amp; cerita di balik layar</string>
     <string name="blog_promo_title">Sesuatu yang baru dari pengembang</string>
-    <string name="blog_promo_message">Saya baru saja meluncurkan blog SimpMusic di simpmusic.org — berbagi cerita di balik SimpMusic, ulasan mendalam soal teknologi musik, dan catatan teknik. Silakan baca kalau Anda penasaran ✨</string>
     <string name="visit_blog">Kunjungi blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Judul</string>
@@ -231,8 +230,6 @@
     <string name="skip_sponsor_part_of_video">Lewati bagian sponsor dari video</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">Terjadi kesalahan yang tidak terduga. Mohon maaf atas ketidaknyamanan ini.</string>
     <string name="customactivityoncrash_error_activity_restart_app">Mulai ulang aplikasi</string>
-    <string name="help_build_lyrics_database">Bantu SimpMusic membangun basis data lirik</string>
-    <string name="help_build_lyrics_database_description">Kirim lirik yang telah Anda simpan ke basis data lirik SimpMusic</string>
     <string name="customactivityoncrash_error_activity_close_app">Tutup aplikasi</string>
     <string name="customactivityoncrash_error_activity_error_details">Rincian kesalahan</string>
     <string name="customactivityoncrash_error_activity_error_details_title">Rincian kesalahan</string>
@@ -303,7 +300,6 @@
     <string name="older_first">Terlama dulu</string>
     <string name="newer_first">Terbaru dulu</string>
     <string name="added_date">Tanggal ditambahkan</string>
-    <string name="credit_app">Aplikasi musik sederhana yang menggunakan YouTube Music untuk backend \n\nSimpMusic adalah proyek sumber terbuka untuk streaming musik dari YouTube dan YouTube Music tanpa iklan dan pelacakan. SimpMusic menyediakan banyak fitur:\n\n - Streaming musik\n - Lirik yang disinkronkan\n - Personalisasi data\n - dll... \n\nSimpMusic selalu gratis dan tidak ada iklan\n\nDibangun dengan ❤️ oleh Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="issue_tracker">Pelacakan Masalah</string>
     <string name="featured_playlists">Daftar Putar Unggulan</string>
     <string name="featured_inArtist">Termasuk di</string>
@@ -485,7 +481,6 @@
     <string name="loading">Memuat</string>
     <string name="updating">Memperbarui</string>
     <string name="go_to_log_in_page">Pergi ke halaman masuk</string>
-    <string name="log_in_warning">YouTube Music sekarang mengharuskan Anda masuk untuk melakukan streaming musik, Piped Instance terkadang tidak dapat berfungsi juga. Anda harus masuk ke YouTube untuk mendapatkan pengalaman yang lebih baik dengan SimpMusic.</string>
     <string name="spotify_canvas_cache">Tembolok Kanvas Spotify</string>
     <string name="clear_canvas_cache">Hapus tembolok kanvas</string>
     <string name="listening_history">Riwayat mendengarkan</string>
@@ -535,12 +530,9 @@
     <string name="other_version">Versi lainnya</string>
     <string name="later">Nanti</string>
     <string name="give_a_star">Berikan bintang</string>
-    <string name="enjoying_simpmusic">Menikmati SimpMusic</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Jika Anda menikmati penggunaan SimpMusic, beri bintang pada SimpMusic di GitHub atau tinggalkan ulasan di sana</string>
     <string name="if_you_love_my_work_consider">"Jika Anda menyukai karya saya, pertimbangkan "</string>
     <string name="buying_me_a_coffee">membelikanku secangkir kopi.</string>
     <string name="footguns_promo_title">Setiap jebakan yang pernah saya alami</string>
-    <string name="footguns_promo_message">SimpMusic menghabiskan banyak malam saya karena jebakan Kotlin dan Compose yang tidak pernah diperingatkan dokumentasi mana pun. Saya menuliskan semuanya di kotlin-footguns agar Anda tidak kehilangan malam yang sama. Jika itu menyelamatkan satu malam Anda saja, sebuah bintang akan sangat berarti bagi saya.</string>
     <string name="fade_audio_effect">Efek audio memudar</string>
     <string name="disabled">Nonaktifkan</string>
     <string name="fade_audio_effect_duration">Durasi efek audio memudar (mili detik) (Atur ke 0 untuk menonaktifkan)</string>
@@ -620,7 +612,7 @@
     <string name="backup_downloaded">Cadangkan data yang diunduh</string>
     <string name="backup_downloaded_description">Cadangkan semua data lagu yang diunduh</string>
     <string name="auto_backup">Pencadangan otomatis</string>
-    <string name="auto_backup_description">Cadangkan data Anda secara otomatis ke folder Unduhan/SimpMusic</string>
+    <string name="auto_backup_description">Cadangkan data Anda secara otomatis ke folder Unduhan/Bunyu Audio</string>
     <string name="backup_frequency">Frekuensi pencadangan</string>
     <string name="daily">Harian</string>
     <string name="weekly">Mingguan</string>
@@ -804,7 +796,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Impor daftar putar</string>
     <string name="import_playlists_from_other_apps">Impor daftar putar dari aplikasi lain</string>
-    <string name="import_data_intro">Impor memasukkan playlist yang dikonversi dari Spotify, Apple Music, atau aplikasi klien YT Music lain, termasuk playlist dan album dari tautan Spotify atau Apple Music.\nAlat konversi: https://www.simpmusic.org/tools\nDi SimpMusic, hanya file playlist dalam format kami sendiri yang bisa diimpor</string>
     <string name="import_reading_file">Membaca file…</string>
     <string name="import_progress_matching">Mencari lagu di YouTube Music: %1$d dari %2$d</string>
     <string name="import_progress_songs">%1$d dari %2$d lagu</string>
@@ -812,7 +803,7 @@
     <string name="import_result_not_found">%1$d lagu tidak ditemukan di YouTube Music dan dilewati.</string>
     <string name="import_result_skipped">%1$d entri dilewati karena lagunya tidak ada di file.</string>
     <string name="import_failed">Impor gagal</string>
-    <string name="import_invalid_file">File ini bukan file impor Bunyu Audio yang valid. Konversikan pustaka Anda di simpmusic.org terlebih dahulu.</string>
+
     <string name="analytics">Analitik</string>
     <string name="select_all">Pilih semua</string>
     <string name="n_selected">%1$d dipilih</string>
@@ -868,7 +859,7 @@
     <string name="lt_room_code_incomplete">Masukkan kode ruang, %1$d huruf dan angka</string>
     <string name="lt_show_qr">Tampilkan kode QR</string>
     <string name="lt_qr_title">Pindai untuk bergabung</string>
-    <string name="lt_qr_desc">Pindai di Bunyu Audio, atau dengan aplikasi kamera ponsel yang sudah terpasang SimpMusic. Semua orang harus berada di server yang sama.</string>
+    <string name="lt_qr_desc">Pindai di Bunyu Audio, atau dengan aplikasi kamera ponsel yang sudah terpasang Bunyu Audio. Semua orang harus berada di server yang sama.</string>
     <string name="lt_scan_qr">Pindai kode QR</string>
     <string name="lt_scan_qr_image">Baca kode QR dari gambar</string>
     <string name="lt_scan_hint">Arahkan kamera ke kode QR ruang</string>
@@ -1050,7 +1041,6 @@
     <string name="library_sync_logins_waiting">Menunggu %1$s menerima. Konfirmasi di komputer.</string>
     <string name="library_sync_logins_declined">%1$s tidak menerima info masuk.</string>
     <string name="modified_build_title">Aplikasi tidak resmi</string>
-    <string name="modified_build_message">Anda memakai salinan SimpMusic tidak resmi yang telah diubah atau dikemas ulang oleh orang lain. Salinan ini tidak dapat digunakan. Unduh versi resmi dari simpmusic.org.</string>
     <string name="taste_title">Bagaimana selera musik Anda?</string>
     <string name="taste_invite">Biarkan AI membaca riwayat mendengarkan Anda selama 12 bulan terakhir dan memberi tahu Anda.</string>
     <string name="taste_loading_title">Membaca selera musik Anda…</string>

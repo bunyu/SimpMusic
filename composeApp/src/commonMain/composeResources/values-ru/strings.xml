@@ -150,7 +150,6 @@
     <string name="developer_blog">Блог разработчика</string>
     <string name="developer_blog_tagline">Читайте заметки разработчика, руководства и информацию о процессе разработки</string>
     <string name="blog_promo_title">Что-то новое из разработки</string>
-    <string name="blog_promo_message">Я только что запустил свой персональный блог на simpmusic.org — поделитесь историей за SimpMusic, музыкальными погружениями и инженерными заметками. Читайте, если интересно ✨</string>
     <string name="visit_blog">Посетить блог</string>
     <string name="paypal">PayPal</string>
     <string name="title">Название</string>
@@ -237,8 +236,6 @@
     <string name="skip_sponsor_part_of_video">Пропустить спонсорскую часть видео</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">Неизвестная ошибка. Извините за неудобства.</string>
     <string name="customactivityoncrash_error_activity_restart_app">Перезапустить приложение</string>
-    <string name="help_build_lyrics_database">Помогите SimpMusic Lyrics создать базу данных текстов песен</string>
-    <string name="help_build_lyrics_database_description">Отправить сохраненные тексты песен в базу данных SimpMusic lyrics</string>
     <string name="customactivityoncrash_error_activity_close_app">Закрыть приложение</string>
     <string name="customactivityoncrash_error_activity_error_details">Подробные сведения об ошибке</string>
     <string name="customactivityoncrash_error_activity_error_details_title">Подробные сведения об ошибке</string>
@@ -309,7 +306,6 @@
     <string name="older_first">Сначала старые</string>
     <string name="newer_first">Сначала новые</string>
     <string name="added_date">Дата добавления</string>
-    <string name="credit_app">Простое музыкальное приложение, использующее YouTube Music в качестве серверной части. \n\nSimpMusic — это проект с открытым исходным кодом для потоковой передачи музыки с YouTube и YouTube Music без рекламы и отслеживания. SimpMusic предоставляет множество функций:\n\n - Потоковое воспроизведение музыки \n - Синхронизированные тексты песен\n - Персонализация данных\n - и т. д. \n\nSimpMusic бесплатен и без рекламы\n\nСоздал с ❤️ Туан Минь Нгуен Дык (maxrave-dev)</string>
     <string name="issue_tracker">Трекер проблем</string>
     <string name="featured_playlists">Избранные плейлисты</string>
     <string name="featured_inArtist">Где встречается</string>
@@ -494,7 +490,6 @@
     <string name="loading">Загрузка</string>
     <string name="updating">Обновление</string>
     <string name="go_to_log_in_page">Войти в аккаунт</string>
-    <string name="log_in_warning">YouTube Music теперь требует входа в систему для потоковой передачи музыки, Piped Instance иногда тоже не может работать. Вам следует войти в систему YouTube, чтобы получить лучший опыт работы с SimpMusic.</string>
     <string name="spotify_canvas_cache">Кэш Canvas Spotify</string>
     <string name="clear_canvas_cache">Очистить кэш Canvas</string>
     <string name="listening_history">История прослушивания</string>
@@ -544,12 +539,9 @@
     <string name="other_version">Другие версии</string>
     <string name="later">Позже</string>
     <string name="give_a_star">Дать звезду</string>
-    <string name="enjoying_simpmusic">Нравится SimpMusic</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Если вам нравится пользоваться SimpMusic, оцените SimpMusic на GitHub или оставьте свой отзыв на</string>
     <string name="if_you_love_my_work_consider">"Если вам нравится моя работа, рассмотрите "</string>
     <string name="buying_me_a_coffee">купить мне кофе.</string>
     <string name="footguns_promo_title">Все ловушки, в которые я попал</string>
-    <string name="footguns_promo_message">Я потратил много ночей, борясь с проблемами Kotlin и Compose, о которых не было написано нигде в документации, ради SimpMusic. Я задокументировал каждую из них в kotlin-footguns, чтобы вам не пришлось тратить на эти проблемы столько же. Если это помогло сохранить хотя бы одну из ваших ночей, поставьте, пожалуйста, звезду. Я буду очень признателен.</string>
     <string name="fade_audio_effect">Эффект затухания звука</string>
     <string name="disabled">Отключить</string>
     <string name="fade_audio_effect_duration">Продолжительность эффекта затухания звука (мс) (Установите 0 для отключения)</string>
@@ -629,7 +621,7 @@
     <string name="backup_downloaded">Резервное копирование загруженных данных</string>
     <string name="backup_downloaded_description">Резервное копирование всех загруженных данных песен</string>
     <string name="auto_backup">Авторезервирование</string>
-    <string name="auto_backup_description">Автоматически сохранять резервные копии данных в папку Downloads/SimpMusic</string>
+    <string name="auto_backup_description">Автоматически сохранять резервные копии данных в папку Downloads</string>
     <string name="backup_frequency">Частота резервного копирования</string>
     <string name="daily">Ежедневно</string>
     <string name="weekly">Еженедельно</string>
@@ -814,7 +806,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Импортировать плейлист</string>
     <string name="import_playlists_from_other_apps">Импортирует плейлисты из других приложений</string>
-    <string name="import_data_intro">Импорт добавляет плейлисты, сконвертированные из Spotify, Apple Music или другого клиента YT Music, включая плейлисты и альбомы по ссылке Spotify или Apple Music.\nИнструмент для конвертации: https://www.simpmusic.org/tools\nВ SimpMusic можно импортировать только файлы плейлистов в нашем собственном формате</string>
     <string name="import_reading_file">Чтение файла…</string>
     <string name="import_progress_matching">Поиск песен в YouTube Music: %1$d из %2$d</string>
     <string name="import_progress_songs">%1$d из %2$d песен</string>
@@ -822,7 +813,7 @@
     <string name="import_result_not_found">%1$d песен не найдено в YouTube Music, они пропущены.</string>
     <string name="import_result_skipped">%1$d записей было пропущено, потому что такой песни нет в файле.</string>
     <string name="import_failed">Сбой импорта</string>
-    <string name="import_invalid_file">Этот файл не является допустимым файлом импорта SimpMusic. Сначала конвертируйте вашу библиотеку на simpmusic.org.</string>
+
     <string name="analytics">Статистика</string>
     <string name="select_all">Выделить все</string>
     <string name="n_selected">%1$d выбрано</string>
@@ -878,7 +869,7 @@
     <string name="lt_room_code_incomplete">Введите код комнаты: %1$d символов, буквы и цифры</string>
     <string name="lt_show_qr">Показать QR-код</string>
     <string name="lt_qr_title">Отсканируйте, чтобы присоединиться</string>
-    <string name="lt_qr_desc">Отсканируйте его в Bunyu Audio или камерой телефона, на котором установлен SimpMusic. Все должны быть на одном сервере.</string>
+    <string name="lt_qr_desc">Отсканируйте его в Bunyu Audio или камерой телефона, на котором установлен Bunyu Audio. Все должны быть на одном сервере.</string>
     <string name="lt_scan_qr">Сканировать QR-код</string>
     <string name="lt_scan_qr_image">Считать QR-код с изображения</string>
     <string name="lt_scan_hint">Наведите камеру на QR-код комнаты</string>
@@ -1060,7 +1051,6 @@
     <string name="library_sync_logins_waiting">Ждем, пока %1$s примет данные. Подтвердите на компьютере.</string>
     <string name="library_sync_logins_declined">%1$s не принял данные для входа.</string>
     <string name="modified_build_title">Неофициальное приложение</string>
-    <string name="modified_build_message">Вы используете неофициальную версию SimpMusic, которая была модифицирована или пересобрана посторонними людьми. Оно не может быть использовано. Загрузите официальную версию с simpmusic.org.</string>
     <string name="taste_title">Какой Ваш музыкальный вкус?</string>
     <string name="taste_invite">Позвольте ИИ посмотреть Вашу историю прослушивания за 12 месяцев и рассказать Вам.</string>
     <string name="taste_loading_title">Читаем историю прослушивания...</string>

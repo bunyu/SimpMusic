@@ -144,7 +144,6 @@
     <string name="developer_blog">บล็อกนักพัฒนา</string>
     <string name="developer_blog_tagline">อ่านบันทึกจากผู้พัฒนา บทแนะนำ &amp; เบื้องหลังการทำงาน</string>
     <string name="blog_promo_title">สิ่งใหม่จากผู้พัฒนา</string>
-    <string name="blog_promo_message">ฉันเพิ่งเปิดบล็อก SimpMusic ที่ simpmusic.org — แบ่งปันเรื่องราวเบื้องหลัง SimpMusic เจาะลึกเทคโนโลยีดนตรี และบันทึกด้านวิศวกรรม ลองอ่านดูถ้าคุณสนใจ ✨</string>
     <string name="visit_blog">เยี่ยมชมบล็อก</string>
     <string name="paypal">PayPal</string>
     <string name="title">ชื่อ</string>
@@ -227,12 +226,10 @@
     <string name="save">บันทึก</string>
     <string name="crop_cover">ครอบตัดปก</string>
     <string name="saved">บันทึกแล้ว</string>
-    <string name="sponsor_block_intro">SponsorBlock เป็นระบบที่ผู้คนกลุ่มหนึ่งสร้างมาสำหรับการข้ามส่วนที่น่ารำคาญของวิดีโอบน YouTube\nข้อมูลเพิ่มเติม: https://sponsor.ajay.app/\nในแอปSimpMusic SponsorBlock จะใช้งานได้เมื่ออุปกรณ์ออนไลน์อยู่เท่านั้น</string>
+    <string name="sponsor_block_intro">SponsorBlock เป็นระบบที่ผู้คนกลุ่มหนึ่งสร้างมาสำหรับการข้ามส่วนที่น่ารำคาญของวิดีโอบน YouTube\nข้อมูลเพิ่มเติม: https://sponsor.ajay.app/\nในแอปBunyu Audio SponsorBlock จะใช้งานได้เมื่ออุปกรณ์ออนไลน์อยู่เท่านั้น</string>
     <string name="skip_sponsor_part_of_video">ข้ามส่วนผู้สนับสนุนของวิดีโอ</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">เกิดข้อผิดพลาดที่ไม่คาดคิด ขออภัยในความไม่สะดวก</string>
     <string name="customactivityoncrash_error_activity_restart_app">รีสตาร์ทแอป</string>
-    <string name="help_build_lyrics_database">มีส่วนร่วมในการสร้างฐานข้อมูลเนื้อเพลงกับ SimpMusic Lyrics</string>
-    <string name="help_build_lyrics_database_description">อัปโหลดเนื้อเพลงที่คุณบันทึกไว้ไปยังฐานข้อมูล SimpMusic Lyrics</string>
     <string name="customactivityoncrash_error_activity_close_app">ปิดแอป</string>
     <string name="customactivityoncrash_error_activity_error_details">รายละเอียดข้อผิดพลาด</string>
     <string name="customactivityoncrash_error_activity_error_details_title">รายละเอียดข้อผิดพลาด</string>
@@ -303,7 +300,6 @@
     <string name="older_first">เรียงจากเก่าไปใหม่</string>
     <string name="newer_first">เรียงจากใหม่ไปเก่า</string>
     <string name="added_date">เพิ่มวันที่</string>
-    <string name="credit_app">แอปเพลงง่ายๆ ที่ใช้ YouTube Music สำหรับแบ็กเอนด์ \n\nSimpMusic เป็นโครงการโอเพ่นซอร์สสำหรับสตรีมเพลงจาก YouTube และ YouTube Music โดยไม่มีโฆษณาและการติดตาม SimpMusic มีคุณสมบัติมากมาย:\n\n - สตรีมเพลง \n - เนื้อเพลงที่ซิงค์กัน\n - ปรับแต่งข้อมูล\n - ฯลฯ…\n\nSimpMusic ฟรีเสมอและไม่มีโฆษณา\n\nสร้างด้วย ❤️ จาก Tuan Minh Nguyen Duc (maxrave-dev)</string>
     <string name="issue_tracker">ติดตามปัญหา</string>
     <string name="featured_playlists">เพลย์ลิสต์ที่โดดเด่น</string>
     <string name="featured_inArtist">โดดเด่นบน</string>
@@ -485,7 +481,6 @@
     <string name="loading">กำลังโหลด</string>
     <string name="updating">กำลังอัพเดต</string>
     <string name="go_to_log_in_page">ไปที่หน้าเข้าสู่ระบบ</string>
-    <string name="log_in_warning">ตอนนี้ YouTube Music ต้องการให้คุณเข้าสู่ระบบเพื่อสตรีมเพลง Piped Instance อาจไม่สามารถใช้งานได้ในบางครั้ง คุณควรเข้าสู่ระบบ YouTube เพื่อรับประสบการณ์ที่ดีขึ้นกับ SimpMusic</string>
     <string name="spotify_canvas_cache">แคช Spotify Canvas</string>
     <string name="clear_canvas_cache">ล้างแคช canvas</string>
     <string name="listening_history">ประวัติการฟัง</string>
@@ -535,12 +530,9 @@
     <string name="other_version">เวอร์ชั่นอื่นๆ</string>
     <string name="later">ไว้ที่หลังนะ</string>
     <string name="give_a_star">ให้ดาว</string>
-    <string name="enjoying_simpmusic">กำลังเพลิดเพลินกับ SimpMusic</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">หากสนุกกับการใช้ SimpMusic กรุณากดดาวที่ SimpMusic บน GitHub หรือเขียนรีวิวให้ด้วยนะ</string>
     <string name="if_you_love_my_work_consider">"ถ้าคุณชอบผลงานของฉัน ลองพิจารณา "</string>
     <string name="buying_me_a_coffee">เลี้ยงกาแฟฉัน</string>
     <string name="footguns_promo_title">กับดักทุกอันที่ฉันเคยตกลงไป</string>
-    <string name="footguns_promo_message">SimpMusic ทำให้ฉันเสียหลายคืนไปกับกับดักของ Kotlin และ Compose ที่ไม่มีเอกสารไหนเตือนไว้ ฉันจดทุกอย่างไว้ใน kotlin-footguns เพื่อให้คุณไม่ต้องเสียคืนแบบเดียวกัน ถ้ามันช่วยคุณได้แม้แต่คืนเดียว การกดดาวให้จะมีความหมายกับฉันมาก</string>
     <string name="fade_audio_effect">เอฟเฟกต์การจางเสียง</string>
     <string name="disabled">ปิดการใช้งาน</string>
     <string name="fade_audio_effect_duration">ระยะเวลาเอฟเฟกต์การจางเสียง (มิลลิวินาที) (ตั้งค่าเป็น 0 เพื่อปิดการใช้งาน)</string>
@@ -620,7 +612,7 @@
     <string name="backup_downloaded">สำรองข้อมูลที่ดาวน์โหลด</string>
     <string name="backup_downloaded_description">สำรองข้อมูลเพลงที่ดาวน์โหลดทั้งหมด</string>
     <string name="auto_backup">สำรองข้อมูลอัตโนมัติ</string>
-    <string name="auto_backup_description">สำรองข้อมูลของคุณไปยังโฟลเดอร์ Downloads/SimpMusic โดยอัตโนมัติ</string>
+    <string name="auto_backup_description">สำรองข้อมูลของคุณไปยังโฟลเดอร์ Downloads โดยอัตโนมัติ</string>
     <string name="backup_frequency">ความถี่ในการสำรองข้อมูล</string>
     <string name="daily">รายวัน</string>
     <string name="weekly">รายสัปดาห์</string>
@@ -804,7 +796,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">นำเข้าเพลย์ลิสต์</string>
     <string name="import_playlists_from_other_apps">นำเข้าเพลย์ลิสต์จากแอปอื่น</string>
-    <string name="import_data_intro">การนำเข้าจะนำเพลย์ลิสต์ที่แปลงมาจาก Spotify, Apple Music หรือแอปไคลเอนต์ YT Music อื่นเข้ามา รวมถึงเพลย์ลิสต์และอัลบั้มจากลิงก์ Spotify หรือ Apple Music\nเครื่องมือแปลง: https://www.simpmusic.org/tools\nใน SimpMusic นำเข้าได้เฉพาะไฟล์เพลย์ลิสต์ในรูปแบบของเราเท่านั้น</string>
     <string name="import_reading_file">กำลังอ่านไฟล์...</string>
     <string name="import_progress_matching">กำลังค้นหาเพลงใน YouTube Music: %1$d จาก %2$d</string>
     <string name="import_progress_songs">%1$d จาก %2$d เพลง</string>
@@ -812,7 +803,7 @@
     <string name="import_result_not_found">ไม่พบ %1$d เพลงใน YouTube Music จึงไม่ได้นำเข้า</string>
     <string name="import_result_skipped">ข้าม %1$d รายการเพราะไม่มีเพลงนั้นในไฟล์</string>
     <string name="import_failed">นำเข้าไม่สำเร็จ</string>
-    <string name="import_invalid_file">ไฟล์นี้ไม่ใช่ไฟล์นำเข้า Bunyu Audio ที่ถูกต้อง โปรดแปลงคลังเพลงของคุณที่ simpmusic.org ก่อน</string>
+
     <string name="analytics">การวิเคราะห์</string>
     <string name="select_all">เลือกทั้งหมด</string>
     <string name="n_selected">เลือกแล้ว %1$d รายการ</string>
@@ -1050,7 +1041,6 @@
     <string name="library_sync_logins_waiting">กำลังรอให้ %1$s ยอมรับ ยืนยันบนคอมพิวเตอร์</string>
     <string name="library_sync_logins_declined">%1$s ไม่ยอมรับข้อมูลการลงชื่อเข้าใช้</string>
     <string name="modified_build_title">แอปที่ไม่เป็นทางการ</string>
-    <string name="modified_build_message">คุณกำลังใช้ SimpMusic ฉบับที่ไม่เป็นทางการซึ่งถูกผู้อื่นแก้ไขหรือแพ็กใหม่ ไม่สามารถใช้งานได้ ดาวน์โหลดเวอร์ชันทางการจาก simpmusic.org</string>
     <string name="taste_title">รสนิยมดนตรีของคุณเป็นแบบไหน</string>
     <string name="taste_invite">ให้ AI อ่านการฟังของคุณในช่วง 12 เดือนที่ผ่านมาแล้วบอกคุณ</string>
     <string name="taste_loading_title">กำลังอ่านรสนิยมดนตรีของคุณ…</string>

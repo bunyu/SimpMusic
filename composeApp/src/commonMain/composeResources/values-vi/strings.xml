@@ -144,7 +144,6 @@
     <string name="developer_blog">Blog của nhà phát triển</string>
     <string name="developer_blog_tagline">Đọc các ghi chép của nhà phát triển, hướng dẫn &amp; đằng sau các tính năng</string>
     <string name="blog_promo_title">Một vài điều mới đến từ nhà phát triển</string>
-    <string name="blog_promo_message">Tôi vừa ra mắt blog cá nhân của mình tại simpmusic.org — nơi chia sẻ câu chuyện đằng sau SimpMusic, những phân tích chuyên sâu về công nghệ âm nhạc và những ghi chú kỹ thuật. Hãy ghé thăm nếu bạn tò mò nhé ✨</string>
     <string name="visit_blog">Ghé thăm blog</string>
     <string name="paypal">PayPal</string>
     <string name="title">Tiêu đề</string>
@@ -234,8 +233,6 @@
     <string name="skip_sponsor_part_of_video">Bỏ qua phân đoạn được tài trợ của video</string>
     <string name="customactivityoncrash_error_activity_error_occurred_explanation">Đã xảy ra lỗi không mong muốn. Xin lỗi vì sự bất tiện.</string>
     <string name="customactivityoncrash_error_activity_restart_app">Khởi động lại ứng dụng</string>
-    <string name="help_build_lyrics_database">Giúp đỡ SimpMusic lyrics xây dựng cơ sở dữ liệu lời bài hát</string>
-    <string name="help_build_lyrics_database_description">Gửi lời bài hát đã lưu của bạn tới cơ sở dữ liệu của SimpMusic lyrics</string>
     <string name="customactivityoncrash_error_activity_close_app">Đóng ứng dụng</string>
     <string name="customactivityoncrash_error_activity_error_details">Chi tiết lỗi</string>
     <string name="customactivityoncrash_error_activity_error_details_title">Chi tiết lỗi</string>
@@ -306,7 +303,6 @@
     <string name="older_first">Cũ trước</string>
     <string name="newer_first">Mới trước</string>
     <string name="added_date">Ngày thêm vào</string>
-    <string name="credit_app">Một ứng dụng âm nhạc đơn giản sử dụng dữ liệu từ YouTube Music \n\nSimpMusic là một dự án nguồn mở để phát nhạc từ YouTube và YouTube Music mà không bị quảng cáo và theo dõi. SimpMusic cung cấp nhiều tính năng:\n\n - Phát nhạc \n - Lời bài hát được đồng bộ hóa\n - Cá nhân hóa dữ liệu\n - v.v… \n\nSimpMusic luôn miễn phí và không có quảng cáo\n\nXây dựng với ❤️ bởi Nguyên Đức Tuấn Minh (maxrave-dev)</string>
     <string name="issue_tracker">Theo dõi lỗi</string>
     <string name="featured_playlists">Danh sách phát nổi bật</string>
     <string name="featured_inArtist">Nổi bật</string>
@@ -488,7 +484,6 @@
     <string name="loading">Đang tải</string>
     <string name="updating">Đang cập nhật</string>
     <string name="go_to_log_in_page">Đi tới trang đăng nhập</string>
-    <string name="log_in_warning">YouTube Music hiện tại đang yêu cầu đăng nhập để nghe nhạc trực tuyến, cũng như các thực thể Piped đôi khi không hoạt động. Bạn nên đăng nhập vào YouTube để có trải nghiệm nghe nhạc tốt nhất với SimpMusic.</string>
     <string name="spotify_canvas_cache">Cache của Spotify Canvas</string>
     <string name="clear_canvas_cache">Xoá bộ nhớ cache của Spotify Canvas</string>
     <string name="listening_history">Lịch sử nghe</string>
@@ -538,12 +533,9 @@
     <string name="other_version">Phiên bản khác</string>
     <string name="later">Để sau</string>
     <string name="give_a_star">Tặng một sao</string>
-    <string name="enjoying_simpmusic">Yêu thích SimpMusic</string>
-    <string name="if_you_enjoy_using_simpmusic_star_simpmusic_on_github_or_leave_a_review_on">Nếu bạn yêu thích SimpMusic, sao SimpMusic trên GitHub hoặc để lại một đánh giá trên</string>
     <string name="if_you_love_my_work_consider">"Nếu bạn cảm thấy yêu thích những gì tôi làm, có thể "</string>
     <string name="buying_me_a_coffee">mua cho tôi một ly cà phê.</string>
     <string name="footguns_promo_title">Mỗi cái bẫy tôi rơi vào</string>
-    <string name="footguns_promo_message">SimpMusic đã khiến tôi mất rất nhiều đêm sử dụng bẫy Kotlin và Compose mà chưa có tài liệu nào cảnh báo tôi. Tôi đã viết từng điều trong số đó bằng kotlin-footguns, để bạn không bị thua trong những đêm tương tự. Nếu nó cứu được dù chỉ một người trong số các bạn, một ngôi sao sẽ có ý nghĩa rất lớn đối với tôi.</string>
     <string name="fade_audio_effect">Hiệu ứng làm mờ âm thanh</string>
     <string name="disabled">Tắt</string>
     <string name="fade_audio_effect_duration">Thời gian làm mờ âm thanh (ms) (Đưa về 0 để tắt)</string>
@@ -623,7 +615,7 @@
     <string name="backup_downloaded">Sao lưu dữ liệu đã tải xuống</string>
     <string name="backup_downloaded_description">Sao lưu tất cả các bài hát đã tải xuống</string>
     <string name="auto_backup">Tự động sao lưu</string>
-    <string name="auto_backup_description">Tự động sao lưu dữ liệu vào thư mục Downloads/SimpMusic</string>
+    <string name="auto_backup_description">Tự động sao lưu dữ liệu vào thư mục Downloads</string>
     <string name="backup_frequency">Tần suất sao lưu</string>
     <string name="daily">Hàng ngày</string>
     <string name="weekly">Hàng tuần</string>
@@ -836,7 +828,6 @@
     <string name="audio_output_hdmi">HDMI</string>
     <string name="import_data">Nhập danh sách phát</string>
     <string name="import_playlists_from_other_apps">Nhập danh sách phát từ ứng dụng khác</string>
-    <string name="import_data_intro">Tính năng nhập sẽ thêm các danh sách phát đã chuyển đổi từ Spotify, Apple Music hoặc một ứng dụng YT Music khác, kể cả danh sách phát và album từ liên kết Spotify hoặc Apple Music.\nCông cụ chuyển đổi: https://www.simpmusic.org/tools\nSimpMusic chỉ nhập được các tệp danh sách phát theo định dạng riêng của chúng tôi</string>
     <string name="import_reading_file">Đang đọc tệp…</string>
     <string name="import_progress_matching">Đang tìm bài hát trên YouTube Music: %1$d / %2$d</string>
     <string name="import_progress_songs">%1$d / %2$d bài hát</string>
@@ -844,7 +835,7 @@
     <string name="import_result_not_found">Không tìm thấy %1$d bài hát trên YouTube Music nên đã bỏ qua.</string>
     <string name="import_result_skipped">%1$d mục đã bị bỏ qua do thiếu bài hát tương ứng trong tệp.</string>
     <string name="import_failed">Nhập dữ liệu thất bại</string>
-    <string name="import_invalid_file">Tệp này không phải là tệp nhập Bunyu Audio hợp lệ. Hãy chuyển đổi thư viện của bạn tại simpmusic.org trước.</string>
+
     <string name="analytics">Thống kê</string>
     <string name="select_all">Chọn tất cả</string>
     <string name="n_selected">Đã chọn %1$d</string>
@@ -900,7 +891,7 @@
     <string name="lt_room_code_incomplete">Nhập mã phòng gồm %1$d chữ và số</string>
     <string name="lt_show_qr">Hiện mã QR</string>
     <string name="lt_qr_title">Quét để vào phòng</string>
-    <string name="lt_qr_desc">Quét bằng Bunyu Audio, hoặc bằng ứng dụng camera của điện thoại có cài SimpMusic. Mọi người phải dùng cùng một máy chủ.</string>
+    <string name="lt_qr_desc">Quét bằng Bunyu Audio, hoặc bằng ứng dụng camera của điện thoại có cài Bunyu Audio. Mọi người phải dùng cùng một máy chủ.</string>
     <string name="lt_scan_qr">Quét mã QR</string>
     <string name="lt_scan_qr_image">Đọc mã QR từ ảnh</string>
     <string name="lt_scan_hint">Hướng camera vào mã QR của phòng</string>
@@ -1082,7 +1073,6 @@
     <string name="library_sync_logins_waiting">Đang chờ %1$s chấp nhận. Hãy xác nhận trên máy tính.</string>
     <string name="library_sync_logins_declined">%1$s đã không chấp nhận thông tin đăng nhập.</string>
     <string name="modified_build_title">Ứng dụng không chính thức</string>
-    <string name="modified_build_message">Bạn đang dùng một bản SimpMusic không chính thức do người khác chỉnh sửa hoặc đóng gói lại. Bản này không thể sử dụng. Hãy tải bản chính thức tại simpmusic.org.</string>
     <string name="taste_title">Gu nhạc của bạn là gì?</string>
     <string name="taste_invite">Để AI đọc 12 tháng nghe nhạc gần nhất của bạn và nói cho bạn biết.</string>
     <string name="taste_loading_title">Đang đọc gu nhạc của bạn…</string>
