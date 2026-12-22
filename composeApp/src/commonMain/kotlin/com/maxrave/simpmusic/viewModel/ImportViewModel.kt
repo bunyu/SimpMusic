@@ -25,6 +25,7 @@ import com.maxrave.domain.repository.ImportProgress
 import com.maxrave.domain.repository.ImportRepository
 import com.maxrave.logger.LogLevel
 import com.maxrave.simpmusic.viewModel.base.BaseViewModel
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO
 import kotlinx.coroutines.Job
@@ -35,6 +36,8 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import simpmusic.composeapp.generated.resources.Res
 import simpmusic.composeapp.generated.resources.import_invalid_file
+import simpmusic.composeapp.generated.resources.spotify_import_invalid_link
+import simpmusic.composeapp.generated.resources.spotify_import_unavailable
 
 /**
  * Drives an import of a file produced by the SimpMusic web converter.
@@ -53,18 +56,38 @@ class ImportViewModel(
 
     private var importJob: Job? = null
 
-    fun import(uri: Uri) {
+    fun import(uri: Uri) = startImport(Res.string.import_invalid_file) {
+        withContext(Dispatchers.IO) { readPickedFile(uri).decodeToString() }
+    }
+
+    fun importSpotifyPlaylist(link: String) {
+        val playlistId = spotifyPlaylistId(link)
+        if (playlistId == null) {
+            viewModelScope.launch {
+                _importState.value = ImportProgress.Error(getString(Res.string.spotify_import_invalid_link))
+            }
+            return
+        }
+        startImport(Res.string.spotify_import_unavailable) { fetchSpotifyPlaylist(playlistId) }
+    }
+
+    private fun startImport(
+        errorResource: org.jetbrains.compose.resources.StringResource,
+        loadJson: suspend () -> String,
+    ) {
         importJob?.cancel()
         importJob =
             viewModelScope.launch {
                 _importState.value = ImportProgress.Preparing
                 val invalidFileMessage = getString(Res.string.import_invalid_file)
                 val json =
-                    withContext(Dispatchers.IO) {
-                        runCatching { readPickedFile(uri).decodeToString() }
-                    }.getOrElse { throwable ->
-                        log("import: cannot read picked file - ${throwable.message}", LogLevel.WARN)
-                        _importState.value = ImportProgress.Error(invalidFileMessage)
+                    try {
+                        loadJson()
+                    } catch (cancelled: CancellationException) {
+                        throw cancelled
+                    } catch (_: Exception) {
+                        log("Playlist import could not load input", LogLevel.WARN)
+                        _importState.value = ImportProgress.Error(getString(errorResource))
                         return@launch
                     }
                 importRepository.import(json, invalidFileMessage).collect { progress ->

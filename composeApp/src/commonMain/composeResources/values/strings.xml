@@ -1537,4 +1537,11 @@
     <string name="cast_unreachable">Lost the connection to the TV or speaker</string>
     <string name="cast_incompatible">This FCast receiver needs a newer protocol version</string>
     <string name="cast_ended_in_background">Casting stopped while Bunyu Audio was in the background</string>
+    <string name="spotify_import_title">Import Spotify playlist</string>
+    <string name="spotify_import_description">Paste a public Spotify playlist link. Bunyu Audio matches the tracks on YouTube Music.</string>
+    <string name="spotify_import_link">Spotify playlist link</string>
+    <string name="spotify_import_invalid_link">Enter an open.spotify.com playlist link.</string>
+    <string name="spotify_import_unavailable">Could not load this playlist from Spotify. Check your connection and make sure the playlist is public and contains music.</string>
+    <string name="spotify_import_action">Import</string>
+    <string name="spotify_import_preparing">Loading playlist from Spotify…</string>
 </resources>

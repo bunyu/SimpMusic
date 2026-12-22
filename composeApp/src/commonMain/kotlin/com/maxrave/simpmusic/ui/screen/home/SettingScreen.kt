@@ -389,6 +389,12 @@ import simpmusic.composeapp.generated.resources.gemini
 import simpmusic.composeapp.generated.resources.guest
 import simpmusic.composeapp.generated.resources.http
 import simpmusic.composeapp.generated.resources.import_data
+import simpmusic.composeapp.generated.resources.spotify_import_preparing
+import simpmusic.composeapp.generated.resources.spotify_import_action
+import simpmusic.composeapp.generated.resources.spotify_import_invalid_link
+import simpmusic.composeapp.generated.resources.spotify_import_link
+import simpmusic.composeapp.generated.resources.spotify_import_description
+import simpmusic.composeapp.generated.resources.spotify_import_title
 import simpmusic.composeapp.generated.resources.import_failed
 import simpmusic.composeapp.generated.resources.import_playlists_from_other_apps
 import simpmusic.composeapp.generated.resources.import_progress_matching
@@ -650,6 +656,7 @@ fun SettingScreen(
     // converted .json arrives with whatever MIME its source assigned it, and an application/json
     // filter would hide it on some hosts.
     val importViewModel: ImportViewModel = koinViewModel()
+    var importingSpotify by rememberSaveable { mutableStateOf(false) }
     val importState by importViewModel.importState.collectAsStateWithLifecycle()
     val importLauncher =
         filePickerResult { uri ->
@@ -3008,6 +3015,31 @@ fun SettingScreen(
                             }
                         },
                     )
+                    SettingItem(
+                        title = stringResource(Res.string.spotify_import_title),
+                        subtitle = stringResource(Res.string.spotify_import_description),
+                        onClick = {
+                            viewModel.setAlertData(
+                                SettingAlertState(
+                                    title = runBlocking { getString(Res.string.spotify_import_title) },
+                                    message = runBlocking { getString(Res.string.spotify_import_description) },
+                                    textField = SettingAlertState.TextFieldData(
+                                        label = runBlocking { getString(Res.string.spotify_import_link) },
+                                        value = "",
+                                        verifyCodeBlock = {
+                                            (com.maxrave.simpmusic.viewModel.spotifyPlaylistId(it) != null) to
+                                                runBlocking { getString(Res.string.spotify_import_invalid_link) }
+                                        },
+                                    ),
+                                    confirm = runBlocking { getString(Res.string.spotify_import_action) } to { state ->
+                                        importingSpotify = true
+                                        importViewModel.importSpotifyPlaylist(state.textField?.value.orEmpty())
+                                    },
+                                    dismiss = runBlocking { getString(Res.string.cancel) },
+                                ),
+                            )
+                        },
+                    )
                 }
             }
             item(key = "about_us") {
@@ -3057,7 +3089,11 @@ fun SettingScreen(
     importState?.let { progress ->
         ImportProgressDialog(
             progress = progress,
-            onDismiss = importViewModel::dismiss,
+            importingSpotify = importingSpotify,
+            onDismiss = {
+                importingSpotify = false
+                importViewModel.dismiss()
+            },
         )
     }
     val showLoadingDialog by viewModel.showLoadingDialog.collectAsStateWithLifecycle()
@@ -3765,6 +3801,7 @@ internal fun SettingTopBar(
 @Composable
 private fun ImportProgressDialog(
     progress: ImportProgress,
+    importingSpotify: Boolean,
     onDismiss: () -> Unit,
 ) {
     val finished = progress is ImportProgress.Success || progress is ImportProgress.Error
@@ -3789,7 +3826,7 @@ private fun ImportProgressDialog(
                 when (progress) {
                     is ImportProgress.Preparing -> {
                         Text(
-                            text = stringResource(Res.string.import_reading_file),
+                            text = stringResource(if (importingSpotify) Res.string.spotify_import_preparing else Res.string.import_reading_file),
                             style = typo().bodyMedium,
                         )
                         Spacer(Modifier.height(12.dp))
