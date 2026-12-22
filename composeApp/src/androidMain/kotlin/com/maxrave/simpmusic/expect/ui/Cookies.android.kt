@@ -1,3 +1,4 @@
+// Modified for Bunyu Audio.
 /*
  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
  * Copyright (C) 2023-present maxrave-dev and contributors
@@ -127,6 +128,13 @@ actual fun PlatformWebView(
                 }
             settings.javaScriptEnabled = true
             settings.domStorageEnabled = true
+            if (initUrl == com.maxrave.common.Config.LOG_IN_URL) {
+                settings.textZoom = maxOf(settings.textZoom, 135)
+                settings.setSupportZoom(true)
+                settings.builtInZoomControls = true
+                settings.displayZoomControls = false
+                settings.loadWithOverviewMode = false
+            }
 
             // Runs inside the factory, so after ManagedWebView's startup has finished.
             if (clearCookies && cookiesCleared.compareAndSet(false, true)) {

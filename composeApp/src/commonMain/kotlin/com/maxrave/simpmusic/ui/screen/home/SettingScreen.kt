@@ -180,7 +180,6 @@ import com.maxrave.simpmusic.ui.component.LoadingDialog
 import com.maxrave.simpmusic.ui.component.LocalSettingSearch
 import com.maxrave.simpmusic.ui.component.LyricsSourcesSheet
 import com.maxrave.simpmusic.ui.component.RippleIconButton
-import com.maxrave.simpmusic.ui.component.HelpLinks
 import com.maxrave.simpmusic.ui.component.SearchTextField
 import com.maxrave.simpmusic.ui.component.SettingGroup
 import com.maxrave.simpmusic.ui.component.SettingGroupShape
@@ -203,7 +202,6 @@ import com.maxrave.simpmusic.ui.icon.SimpIcons
 import com.maxrave.simpmusic.ui.navigation.destination.home.AppLogDestination
 import com.maxrave.simpmusic.ui.navigation.destination.home.CreditDestination
 import com.maxrave.simpmusic.ui.navigation.destination.login.DiscordLoginDestination
-import com.maxrave.simpmusic.ui.navigation.destination.login.LastfmLoginDestination
 import com.maxrave.simpmusic.ui.navigation.destination.login.LoginDestination
 import com.maxrave.simpmusic.ui.navigation.destination.login.SpotifyLoginDestination
 import com.maxrave.simpmusic.ui.theme.md_theme_dark_primary
@@ -240,13 +238,6 @@ import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 import simpmusic.composeapp.generated.resources.Res
-import simpmusic.composeapp.generated.resources.help_and_feedback
-import simpmusic.composeapp.generated.resources.help_discord
-import simpmusic.composeapp.generated.resources.help_discord_description
-import simpmusic.composeapp.generated.resources.help_reddit
-import simpmusic.composeapp.generated.resources.help_reddit_description
-import simpmusic.composeapp.generated.resources.help_report_bug
-import simpmusic.composeapp.generated.resources.help_report_bug_description
 import simpmusic.composeapp.generated.resources.app_icon_close_warning
 import simpmusic.composeapp.generated.resources.app_icon_liquid_glass
 import simpmusic.composeapp.generated.resources.app_icon_minimalism_dark
@@ -280,18 +271,11 @@ import simpmusic.composeapp.generated.resources.custom_headers_json
 import simpmusic.composeapp.generated.resources.custom_headers_message
 import simpmusic.composeapp.generated.resources.default_model_kilo
 import simpmusic.composeapp.generated.resources.headers_json
-import simpmusic.composeapp.generated.resources.intro_login_to_listenbrainz
 import simpmusic.composeapp.generated.resources.invalid_json_format
 import simpmusic.composeapp.generated.resources.invalid_url_format
 import simpmusic.composeapp.generated.resources.library_artist_count
 import simpmusic.composeapp.generated.resources.liked_songs_count
 import simpmusic.composeapp.generated.resources.listenbrainz
-import simpmusic.composeapp.generated.resources.listenbrainz_scrobbling_info
-import simpmusic.composeapp.generated.resources.listenbrainz_token_empty
-import simpmusic.composeapp.generated.resources.listenbrainz_token_message
-import simpmusic.composeapp.generated.resources.listenbrainz_user_token
-import simpmusic.composeapp.generated.resources.log_in_to_listenbrainz
-import simpmusic.composeapp.generated.resources.log_out_from_listenbrainz
 import simpmusic.composeapp.generated.resources.lyrics_sources
 import simpmusic.composeapp.generated.resources.not_set
 import simpmusic.composeapp.generated.resources.about_us
@@ -321,7 +305,6 @@ import com.maxrave.simpmusic.ui.icon.Search
 import androidx.compose.ui.text.style.TextOverflow
 import simpmusic.composeapp.generated.resources.ai_model_id_required
 import simpmusic.composeapp.generated.resources.ai_provider
-import simpmusic.composeapp.generated.resources.anonymous
 import simpmusic.composeapp.generated.resources.app_log
 import simpmusic.composeapp.generated.resources.app_log_description
 import simpmusic.composeapp.generated.resources.app_name
@@ -334,20 +317,14 @@ import simpmusic.composeapp.generated.resources.audio_reverb_description
 import simpmusic.composeapp.generated.resources.audio_eight_d
 import simpmusic.composeapp.generated.resources.audio_eight_d_description
 import simpmusic.composeapp.generated.resources.eight_d_unavailable
-import simpmusic.composeapp.generated.resources.author
 import simpmusic.composeapp.generated.resources.auto_backup
 import simpmusic.composeapp.generated.resources.auto_backup_description
-import simpmusic.composeapp.generated.resources.auto_check_for_update
-import simpmusic.composeapp.generated.resources.auto_check_for_update_description
 import simpmusic.composeapp.generated.resources.skip_disliked_songs
 import simpmusic.composeapp.generated.resources.skip_disliked_songs_description
 import simpmusic.composeapp.generated.resources.text_size
 import simpmusic.composeapp.generated.resources.text_size_default
 import simpmusic.composeapp.generated.resources.text_size_large
 import simpmusic.composeapp.generated.resources.text_size_small
-import simpmusic.composeapp.generated.resources.usage_statistics
-import simpmusic.composeapp.generated.resources.usage_statistics_description
-import com.maxrave.domain.utils.Telemetry
 import simpmusic.composeapp.generated.resources.auto_download_liked_songs
 import simpmusic.composeapp.generated.resources.auto_download_liked_songs_description
 import simpmusic.composeapp.generated.resources.backup
@@ -355,16 +332,12 @@ import simpmusic.composeapp.generated.resources.backup_downloaded
 import simpmusic.composeapp.generated.resources.backup_downloaded_description
 import simpmusic.composeapp.generated.resources.backup_frequency
 import simpmusic.composeapp.generated.resources.balance_media_loudness
-import simpmusic.composeapp.generated.resources.blog_notification_description
-import simpmusic.composeapp.generated.resources.blog_notification_title
-import simpmusic.composeapp.generated.resources.buy_me_a_coffee
 import simpmusic.composeapp.generated.resources.cancel
 import simpmusic.composeapp.generated.resources.animated_artwork_info
 import simpmusic.composeapp.generated.resources.canvas_info
 import simpmusic.composeapp.generated.resources.categories_sponsor_block
 import simpmusic.composeapp.generated.resources.change
 import simpmusic.composeapp.generated.resources.change_language_warning
-import simpmusic.composeapp.generated.resources.check_for_update
 import simpmusic.composeapp.generated.resources.checking
 import simpmusic.composeapp.generated.resources.clear
 import simpmusic.composeapp.generated.resources.clear_canvas_cache
@@ -377,8 +350,6 @@ import simpmusic.composeapp.generated.resources.clear_player_cache
 import simpmusic.composeapp.generated.resources.clear_thumbnail_cache
 import simpmusic.composeapp.generated.resources.content
 import simpmusic.composeapp.generated.resources.content_country
-import simpmusic.composeapp.generated.resources.contributor_email
-import simpmusic.composeapp.generated.resources.contributor_name
 import simpmusic.composeapp.generated.resources.crossfade
 import simpmusic.composeapp.generated.resources.crossfade_auto
 import simpmusic.composeapp.generated.resources.crossfade_description
@@ -394,10 +365,7 @@ import simpmusic.composeapp.generated.resources.daily
 import simpmusic.composeapp.generated.resources.database
 import simpmusic.composeapp.generated.resources.default_models
 import simpmusic.composeapp.generated.resources.description_and_licenses
-import simpmusic.composeapp.generated.resources.developer_blog
-import simpmusic.composeapp.generated.resources.developer_blog_tagline
 import simpmusic.composeapp.generated.resources.discord_integration
-import simpmusic.composeapp.generated.resources.donation
 import simpmusic.composeapp.generated.resources.downloaded_cache
 import simpmusic.composeapp.generated.resources.enable_animated_artwork
 import simpmusic.composeapp.generated.resources.enable_canvas
@@ -410,7 +378,6 @@ import simpmusic.composeapp.generated.resources.liquid_glass_tinted
 import simpmusic.composeapp.generated.resources.scroll_long_text
 import simpmusic.composeapp.generated.resources.scroll_long_text_description
 import simpmusic.composeapp.generated.resources.enable_rich_presence
-import simpmusic.composeapp.generated.resources.enable_scrobbling
 import simpmusic.composeapp.generated.resources.enable_sponsor_block
 import simpmusic.composeapp.generated.resources.enable_spotify_lyrics
 import simpmusic.composeapp.generated.resources.equalizer
@@ -418,15 +385,11 @@ import simpmusic.composeapp.generated.resources.equalizer_description
 import simpmusic.composeapp.generated.resources.equalizer_type
 import simpmusic.composeapp.generated.resources.equalizer_type_built_in
 import simpmusic.composeapp.generated.resources.equalizer_type_system
-import simpmusic.composeapp.generated.resources.follow_me_on_x
 import simpmusic.composeapp.generated.resources.free_space
 import simpmusic.composeapp.generated.resources.gemini
 import simpmusic.composeapp.generated.resources.guest
-import simpmusic.composeapp.generated.resources.help_build_lyrics_database
-import simpmusic.composeapp.generated.resources.help_build_lyrics_database_description
 import simpmusic.composeapp.generated.resources.http
 import simpmusic.composeapp.generated.resources.import_data
-import simpmusic.composeapp.generated.resources.import_data_intro
 import simpmusic.composeapp.generated.resources.import_failed
 import simpmusic.composeapp.generated.resources.import_playlists_from_other_apps
 import simpmusic.composeapp.generated.resources.import_progress_matching
@@ -436,9 +399,7 @@ import simpmusic.composeapp.generated.resources.import_result
 import simpmusic.composeapp.generated.resources.import_result_not_found
 import simpmusic.composeapp.generated.resources.import_result_skipped
 import simpmusic.composeapp.generated.resources.intro_login_to_discord
-import simpmusic.composeapp.generated.resources.intro_login_to_lastfm
 import simpmusic.composeapp.generated.resources.intro_login_to_spotify
-import simpmusic.composeapp.generated.resources.invalid
 import simpmusic.composeapp.generated.resources.invalid_api_key
 import simpmusic.composeapp.generated.resources.invalid_host
 import simpmusic.composeapp.generated.resources.invalid_language_code
@@ -458,15 +419,12 @@ import simpmusic.composeapp.generated.resources.listening_history
 import simpmusic.composeapp.generated.resources.local_tracking_description
 import simpmusic.composeapp.generated.resources.local_tracking_title
 import simpmusic.composeapp.generated.resources.log_in_to_discord
-import simpmusic.composeapp.generated.resources.log_in_to_lastfm
 import simpmusic.composeapp.generated.resources.log_in_to_spotify
 import simpmusic.composeapp.generated.resources.log_out
 import simpmusic.composeapp.generated.resources.log_out_from_discord
-import simpmusic.composeapp.generated.resources.log_out_from_lastfm
 import simpmusic.composeapp.generated.resources.log_out_from_spotify
 import simpmusic.composeapp.generated.resources.log_out_warning
 import simpmusic.composeapp.generated.resources.logged_in
-import simpmusic.composeapp.generated.resources.logged_in_as
 import simpmusic.composeapp.generated.resources.library_sync_not_paired_android
 import simpmusic.composeapp.generated.resources.library_sync_not_paired_desktop
 import simpmusic.composeapp.generated.resources.library_sync_peer_not_synced
@@ -509,7 +467,6 @@ import simpmusic.composeapp.generated.resources.romanization_ukrainian
 import simpmusic.composeapp.generated.resources.lyrics_style_apple_music
 import simpmusic.composeapp.generated.resources.lyrics_style_classic
 import simpmusic.composeapp.generated.resources.manage_your_youtube_accounts
-import simpmusic.composeapp.generated.resources.maxrave_dev
 import simpmusic.composeapp.generated.resources.monthly
 import simpmusic.composeapp.generated.resources.never
 import simpmusic.composeapp.generated.resources.no_account
@@ -556,7 +513,6 @@ import simpmusic.composeapp.generated.resources.save
 import simpmusic.composeapp.generated.resources.save_all_your_playlist_data
 import simpmusic.composeapp.generated.resources.save_playback_state
 import simpmusic.composeapp.generated.resources.save_shuffle_and_repeat_mode
-import simpmusic.composeapp.generated.resources.scrobbling_info
 import simpmusic.composeapp.generated.resources.send_back_listening_data_to_google
 import simpmusic.composeapp.generated.resources.set
 import simpmusic.composeapp.generated.resources.settings
@@ -593,7 +549,6 @@ import simpmusic.composeapp.generated.resources.thumbnail_cache
 import simpmusic.composeapp.generated.resources.translation_language
 import simpmusic.composeapp.generated.resources.translation_language_message
 import simpmusic.composeapp.generated.resources.unknown
-import simpmusic.composeapp.generated.resources.update_channel
 import simpmusic.composeapp.generated.resources.upload_your_listening_history_to_youtube_music_server_it_will_make_yt_music_recommendation_system_better_working_only_if_logged_in
 import simpmusic.composeapp.generated.resources.use_ai_translation
 import simpmusic.composeapp.generated.resources.use_ai_translation_description
@@ -601,7 +556,6 @@ import simpmusic.composeapp.generated.resources.use_system_font
 import simpmusic.composeapp.generated.resources.use_system_font_description
 import simpmusic.composeapp.generated.resources.use_your_system_equalizer
 import simpmusic.composeapp.generated.resources.user_interface
-import simpmusic.composeapp.generated.resources.user_token
 import simpmusic.composeapp.generated.resources.version_format
 import simpmusic.composeapp.generated.resources.warning
 import simpmusic.composeapp.generated.resources.weekly
@@ -950,23 +904,7 @@ fun SettingScreen(
                         shape = SettingGroupShape,
                         containerColor = settingGroupBackground(),
                     )
-                    // First of all, so a user with a problem finds where to ask before anything else.
-                    SettingGroup(title = stringResource(Res.string.help_and_feedback)) {
-                        SettingItem(
-                            title = stringResource(Res.string.help_discord),
-                            subtitle = stringResource(Res.string.help_discord_description),
-                            onClick = { uriHandler.openUri(HelpLinks.DISCORD) },
-                        )
-                        SettingItem(
-                            title = stringResource(Res.string.help_report_bug),
-                            subtitle = stringResource(Res.string.help_report_bug_description),
-                            onClick = { uriHandler.openUri(HelpLinks.GITHUB_ISSUES) },
-                        )
-                        SettingItem(
-                            title = stringResource(Res.string.help_reddit),
-                            subtitle = stringResource(Res.string.help_reddit_description),
-                            onClick = { uriHandler.openUri(HelpLinks.REDDIT) },
-                        )
+                    SettingGroup(title = appName) {
                         SettingItem(
                             title = stringResource(Res.string.tips_turn_off),
                             subtitle = stringResource(Res.string.tips_turn_off_info),
@@ -2310,64 +2248,6 @@ fun SettingScreen(
                         subtitle = stringResource(Res.string.youtube_auto_captions_description),
                         switch = (youtubeAutoCaptions to { viewModel.setYoutubeAutoCaptions(it) }),
                     )
-                    SettingItem(
-                        title = stringResource(Res.string.help_build_lyrics_database),
-                        subtitle = stringResource(Res.string.help_build_lyrics_database_description),
-                        switch = (helpBuildLyricsDatabase to { viewModel.setHelpBuildLyricsDatabase(it) }),
-                    )
-                    SettingItem(
-                        title = stringResource(Res.string.contributor_name),
-                        subtitle = contributor.first.ifEmpty { stringResource(Res.string.anonymous) },
-                        isEnable = helpBuildLyricsDatabase,
-                        onClick = {
-                            viewModel.setAlertData(
-                                SettingAlertState(
-                                    title = runBlocking { getString(Res.string.contributor_name) },
-                                    textField =
-                                        SettingAlertState.TextFieldData(
-                                            label = runBlocking { getString(Res.string.contributor_name) },
-                                            value = "",
-                                        ),
-                                    message = "",
-                                    confirm =
-                                        runBlocking { getString(Res.string.set) } to { state ->
-                                            viewModel.setContributorName(state.textField?.value ?: "")
-                                        },
-                                    dismiss = runBlocking { getString(Res.string.cancel) },
-                                ),
-                            )
-                        },
-                    )
-                    SettingItem(
-                        title = stringResource(Res.string.contributor_email),
-                        subtitle = contributor.second.ifEmpty { stringResource(Res.string.anonymous) },
-                        isEnable = helpBuildLyricsDatabase,
-                        onClick = {
-                            viewModel.setAlertData(
-                                SettingAlertState(
-                                    title = runBlocking { getString(Res.string.contributor_email) },
-                                    textField =
-                                        SettingAlertState.TextFieldData(
-                                            label = runBlocking { getString(Res.string.contributor_email) },
-                                            value = "",
-                                            verifyCodeBlock = {
-                                                if (it.isNotEmpty()) {
-                                                    (it.contains("@")) to runBlocking { getString(Res.string.invalid) }
-                                                } else {
-                                                    true to ""
-                                                }
-                                            },
-                                        ),
-                                    message = "",
-                                    confirm =
-                                        runBlocking { getString(Res.string.set) } to { state ->
-                                            viewModel.setContributorEmail(state.textField?.value ?: "")
-                                        },
-                                    dismiss = runBlocking { getString(Res.string.cancel) },
-                                ),
-                            )
-                        },
-                    )
                 }
             }
             item(key = "AI") {
@@ -3015,25 +2895,6 @@ fun SettingScreen(
             item(key = "backup") {
                 SettingGroup(
                     title = stringResource(Res.string.backup),
-                    footer = {
-                        val beforeUrl = stringResource(Res.string.import_data_intro).substringBefore("https://www.simpmusic.org/tools")
-                        val afterUrl = stringResource(Res.string.import_data_intro).substringAfter("https://www.simpmusic.org/tools")
-                        Text(
-                            buildAnnotatedString {
-                                append(beforeUrl)
-                                withLink(
-                                    LinkAnnotation.Url(
-                                        "https://www.simpmusic.org/tools",
-                                        TextLinkStyles(style = SpanStyle(color = MaterialTheme.colorScheme.primary)),
-                                    ),
-                                ) {
-                                    append("https://www.simpmusic.org/tools")
-                                }
-                                append(afterUrl)
-                            },
-                            style = typo().bodySmall,
-                        )
-                    },
                 ) {
                     SettingItem(
                         title = stringResource(Res.string.backup_downloaded),
@@ -3176,100 +3037,10 @@ fun SettingScreen(
             item(key = "about_us") {
                 SettingGroup(title = stringResource(Res.string.about_us)) {
                     SettingItem(
-                        title = "Based on SimpMusic by maxrave-dev - https://github.com/maxrave-dev/SimpMusic",
+                        title = appName,
                         subtitle = stringResource(Res.string.version_format, VersionManager.getVersionName()),
                         onClick = {
                             navController.navigate(CreditDestination)
-                        },
-                    )
-                    SettingItem(
-                        title = stringResource(Res.string.auto_check_for_update),
-                        subtitle = stringResource(Res.string.auto_check_for_update_description),
-                        switch = (autoCheckUpdate to { viewModel.setAutoCheckUpdate(it) }),
-                    )
-                    // Only builds that can report have the switch: FOSS installs no sink.
-                    if (Telemetry.isAvailable) {
-                        SettingItem(
-                            title = stringResource(Res.string.usage_statistics),
-                            subtitle = stringResource(Res.string.usage_statistics_description),
-                            switch = (usageStatistics to { viewModel.setUsageStatistics(it) }),
-                        )
-                    }
-                    SettingItem(
-                        title = stringResource(Res.string.update_channel),
-                        subtitle =
-                            if (updateChannel == DataStoreManager.FDROID) {
-                                "F-Droid"
-                            } else {
-                                "SimpMusic GitHub Release"
-                            },
-                        onClick = {
-                            viewModel.setAlertData(
-                                SettingAlertState(
-                                    title = runBlocking { getString(Res.string.update_channel) },
-                                    selectOne =
-                                        SettingAlertState.SelectData(
-                                            listSelect =
-                                                listOf(
-                                                    (updateChannel == DataStoreManager.FDROID) to "F-Droid",
-                                                    (updateChannel == DataStoreManager.GITHUB) to "SimpMusic GitHub Release",
-                                                ),
-                                        ),
-                                    confirm =
-                                        runBlocking { getString(Res.string.change) } to { state ->
-                                            viewModel.setUpdateChannel(
-                                                when (state.selectOne?.getSelected()) {
-                                                    "F-Droid" -> DataStoreManager.FDROID
-                                                    "SimpMusic GitHub Release" -> DataStoreManager.GITHUB
-                                                    else -> DataStoreManager.GITHUB
-                                                },
-                                            )
-                                        },
-                                    dismiss = runBlocking { getString(Res.string.cancel) },
-                                ),
-                            )
-                        },
-                    )
-                    SettingItem(
-                        title = stringResource(Res.string.check_for_update),
-                        subtitle = checkForUpdateSubtitle,
-                        onClick = {
-                            sharedViewModel.checkForUpdate()
-                        },
-                    )
-                    SettingItem(
-                        title = stringResource(Res.string.author),
-                        subtitle = stringResource(Res.string.maxrave_dev),
-                        onClick = {
-                            uriHandler.openUri("https://github.com/maxrave-dev")
-                        },
-                    )
-                    SettingItem(
-                        title = stringResource(Res.string.follow_me_on_x),
-                        subtitle = "@maxrave_dev",
-                        onClick = {
-                            uriHandler.openUri("https://x.com/maxrave_dev")
-                        },
-                    )
-                    SettingItem(
-                        title = stringResource(Res.string.developer_blog),
-                        subtitle = stringResource(Res.string.developer_blog_tagline),
-                        onClick = {
-                            uriHandler.openUri("https://www.simpmusic.org/blogs")
-                        },
-                    )
-                    if (getPlatform() == Platform.Android || getPlatform() == Platform.iOS) {
-                        SettingItem(
-                            title = stringResource(Res.string.blog_notification_title),
-                            subtitle = stringResource(Res.string.blog_notification_description),
-                            switch = (blogNotificationEnabled to { viewModel.setBlogNotificationEnabled(it) }),
-                        )
-                    }
-                    SettingItem(
-                        title = stringResource(Res.string.buy_me_a_coffee),
-                        subtitle = stringResource(Res.string.donation),
-                        onClick = {
-                            uriHandler.openUri("https://github.com/sponsors/maxrave-dev")
                         },
                     )
                     SettingItem(

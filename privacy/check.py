@@ -13,8 +13,11 @@ assert ET.parse(app/'res/xml/network_security_config.xml').find('base-config').g
 for p in [app/'res/drawable/bunyu_audio.xml',*Path('androidApp/src').glob('*/res/values/app_name.xml')]:
     ET.parse(p)
 prefs = read('DataStoreManagerImpl.kt')
-for key in 'SEND_BACK_TO_GOOGLE AUTO_CHECK_FOR_UPDATES BLOG_NOTIFICATION_ENABLED HELP_BUILD_LYRICS_DATABASE SPONSOR_BLOCK_ENABLED LASTFM_SCROBBLE_ENABLED LIBREFM_SCROBBLE_ENABLED TEAL_SCROBBLE_ENABLED LISTENBRAINZ_SCROBBLE_ENABLED'.split():
+for key in 'SEND_BACK_TO_GOOGLE SPONSOR_BLOCK_ENABLED LASTFM_SCROBBLE_ENABLED LIBREFM_SCROBBLE_ENABLED TEAL_SCROBBLE_ENABLED LISTENBRAINZ_SCROBBLE_ENABLED'.split():
     assert f'preferences[{key}] ?: FALSE' in prefs,key
+for field in ('autoCheckForUpdates', 'blogNotificationEnabled', 'helpBuildLyricsDatabase'):
+    assert prefs.split('override val ' + field, 1)[1].split('=', 1)[1].strip().startswith('kotlinx.coroutines.flow.flowOf(FALSE)')
+assert 'ShareSavedLyricsDialog(' not in read('HomeScreen.kt')
 assert '.getTidalRemoteConfig(' not in read('CommonRepositoryImpl.kt')
 assert '.getSimpMusicChart(' not in read('PlaylistRepositoryImpl.kt')
 assert 'signingCerts.singleOrNull() == expected' in read('SharedViewModel.kt')

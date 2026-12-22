@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Modified for Bunyu Audio. -->
 <resources>
     <string name="Song_and_artist_name">曲 • %1$s</string>
     <string name="playlist_and_author">再生リスト • %1$s</string>
@@ -165,7 +166,7 @@
     <string name="albums_inArtist">アルバム</string>
     <string name="singles_inArtist">シングル</string>
     <string name="fans_might_also_like_inArtist">他の人はこんな音楽も聞いています</string>
-    <string name="crash_log">SimpMusic がクラッシュしました。申し訳ありません。\n開発者にクラッシュログを送信してください。</string>
+    <string name="crash_log">Bunyu Audio がクラッシュしました。申し訳ありません。\n開発者にクラッシュログを送信してください。</string>
     <string name="crash">クラッシュ</string>
     <string name="send">送信</string>
     <string name="mail_subject">クラッシュを報告</string>
@@ -267,7 +268,7 @@
     <string name="saved_to_local_playlist">端末内の再生リストに保存しました</string>
     <string name="if_you_want_to_unsync_this_playlist_please_go_to_local_playlist">この再生リストの同期を解除したい場合、端末内の再生リストに移動してください</string>
     <string name="log_in_to_get_YouTube_playlist">ログインしてYouTubeの再生リストを取得</string>
-    <string name="sync_playlist_warning">SimpMusic は YouTube ミュージックの再生リストを自動で作成します。よろしいですか？</string>
+    <string name="sync_playlist_warning">Bunyu Audio は YouTube ミュージックの再生リストを自動で作成します。よろしいですか？</string>
     <string name="syncing">同期中</string>
     <string name="unsync_playlist_warning">"この再生リストの同期を解除しますか？この再生リストはYouTubeミュージックから削除されません "</string>
     <string name="unsyncing">同期を解除中</string>
@@ -283,7 +284,7 @@
     <string name="email">メールアドレス</string>
     <string name="password">パスワード</string>
     <string name="please_enter_your_email_and_password">メールアドレスとパスワードを入力してください。</string>
-    <string name="translation_language_message">言語コードを入力してください (2文字、例: en)。SimpMusic の言語と同じに設定にするには、編集欄を空にしてください。</string>
+    <string name="translation_language_message">言語コードを入力してください (2文字、例: en)。Bunyu Audio の言語と同じに設定にするには、編集欄を空にしてください。</string>
     <string name="invalid_language_code">無効な言語コードです</string>
     <string name="lyrics_provider_youtube">歌詞の提供元 YouTube</string>
     <string name="lyrics_provider_betterlyrics">BetterLyricsが提供する歌詞</string>
@@ -612,8 +613,8 @@
     <string name="contributor_name">貢献者名</string>
     <string name="contributor_email">貢献者のメールアドレス</string>
     <string name="anonymous">匿名</string>
-    <string name="simpmusic_lyrics">SimpMusic Lyrics</string>
-    <string name="lyrics_provider_simpmusic">SimpMusic Lyricsが提供する歌詞</string>
+    <string name="simpmusic_lyrics">api-lyrics</string>
+    <string name="lyrics_provider_simpmusic">api-lyricsが提供する歌詞</string>
     <string name="backup_in_progress">バックアップ中</string>
     <string name="restore_in_progress">復元中</string>
     <string name="backup_downloaded">ダウンロードしたデータをバックアップする</string>
@@ -777,7 +778,7 @@
     <string name="local_tracking_description">再生履歴をローカルデータベースに記録しま す</string>
     <string name="blog_notification_title">ブログ投稿の通知</string>
     <string name="blog_notification_description">新しいブログ投稿が公開されたときに通知されます</string>
-    <string name="simpmusic_charts">SimpMusic チャート</string>
+    <string name="simpmusic_charts">Bunyu Audio チャート</string>
     <string name="crossfading">クロスフェード</string>
     <string name="your_320kbps_url">320kbpsのURL</string>
     <string name="your_320kbps_url_description">アップタイムチェッカーから作業中の URL を自動的に選択するには、空白のままにします。</string>
@@ -867,7 +868,7 @@
     <string name="lt_room_code_incomplete">ルームコードを入力してください（英字と数字を合わせて%1$d文字）</string>
     <string name="lt_show_qr">QRコードを表示</string>
     <string name="lt_qr_title">スキャンして参加</string>
-    <string name="lt_qr_desc">SimpMusic、またはSimpMusicがインストールされている場合は、携帯電話のカメラアプリでスキャンしてください。誰もが同じサーバーにいる必要があります。</string>
+    <string name="lt_qr_desc">Bunyu Audio、またはSimpMusicがインストールされている場合は、携帯電話のカメラアプリでスキャンしてください。誰もが同じサーバーにいる必要があります。</string>
     <string name="lt_scan_qr">QR コードをスキャン</string>
     <string name="lt_scan_qr_image">画像から QR コードを読み込みます</string>
     <string name="lt_scan_hint">部屋のQRコードにカメラを向けてください</string>
@@ -968,7 +969,7 @@
     <string name="login_sync_desktop_description">AndroidのSimpMusicでQRコードをスキャンしてサインインをここに表示します</string>
     <string name="login_sync_android_title">サインインをデスクトップに送信</string>
     <string name="login_sync_android_description">SimpMusicによって表示されるQRコードをコンピュータでスキャンします</string>
-    <string name="login_sync_desktop_instructions">お使いのスマートフォンで、SimpMusic → 設定 → %1$sを開き、このコードをスキャンしてください。</string>
+    <string name="login_sync_desktop_instructions">お使いのスマートフォンで、Bunyu Audio → 設定 → %1$sを開き、このコードをスキャンしてください。</string>
     <string name="login_sync_pick_address">スマートフォンがアクセスできるアドレスを選択します。同じネットワーク、または、Tailscaleを介して。</string>
     <string name="login_sync_phone_connected">スマートフォンが接続されました。続行するにはスマートフォンで確認してください。</string>
     <string name="login_sync_received">%1$sにサインインしました</string>
@@ -1002,7 +1003,7 @@
     <string name="library_sync_peer_not_synced">%1$s · まだ同期していません</string>
     <string name="library_sync_just_now">たった今</string>
     <string name="library_sync_minutes_ago">%1$d 分前</string>
-    <string name="library_sync_desktop_instructions">お使いのスマートフォンで、SimpMusic → 設定 → %1$sを開き、このコードをスキャンしてください。</string>
+    <string name="library_sync_desktop_instructions">お使いのスマートフォンで、Bunyu Audio → 設定 → %1$sを開き、このコードをスキャンしてください。</string>
     <string name="library_sync_windows_public">Windowsがスマートフォンからの接続をブロックしています。このネットワークは「パブリック」に設定されているため、Windowsはほかのデバイスからの接続を拒否します。ネットワークの設定を「プライベート」に変更してください。</string>
     <string name="library_sync_open_network_settings">ネットワーク設定を開く</string>
     <string name="library_sync_port_in_use">別のアプリはポート 48517 を使用しています。閉じて再度お試し下さい。</string>
@@ -1033,7 +1034,7 @@
     <string name="library_sync_computer">コンピューター</string>
     <string name="library_sync_syncs">同期</string>
     <string name="library_sync_syncs_value">いいね、アーティスト、アルバム、ポッドキャスト、プレイリスト、履歴</string>
-    <string name="library_sync_first_sync_phone">最初の同期が進行中です。両方のデバイスで SimpMusic を開いたままにしてください。</string>
+    <string name="library_sync_first_sync_phone">最初の同期が進行中です。両方のデバイスで Bunyu Audio を開いたままにしてください。</string>
     <string name="library_sync_syncing">同期中…</string>
     <string name="library_sync_last_synced">最終同期：%1$s · SimpMusicを開いたときと、その後15分ごとに自動的に同期されます</string>
     <string name="library_sync_sync_now">今すぐ同期</string>
@@ -1065,7 +1066,7 @@
     <string name="taste_regenerate">再生成</string>
     <string name="taste_share_title">あなたの音楽の好みを共有</string>
     <string name="taste_card_title">私の音楽の好み</string>
-    <string name="taste_card_subtitle">SimpMusic で 12 ヶ月</string>
+    <string name="taste_card_subtitle">Bunyu Audio で 12 ヶ月</string>
     <string name="receipt_open">再生履歴レシート</string>
     <string name="receipt_share_title">レシートを共有</string>
     <string name="receipt_order">%2$sの注文 #%1$s</string>
@@ -1161,7 +1162,7 @@
     <string name="recognize_listening">聴き取り中…</string>
     <string name="recognize_listening_hint">スマートフォンを音楽の近くにかざしてください</string>
     <string name="recognize_identifying">認識中…</string>
-    <string name="recognize_find">SimpMusic で検索</string>
+    <string name="recognize_find">Bunyu Audio で検索</string>
     <string name="recognize_listen_again">もう一度聴く</string>
     <string name="recognize_no_match">該当するものなし</string>
     <string name="recognize_no_match_hint">音楽にもっと近づいて、もう一度試してください</string>
