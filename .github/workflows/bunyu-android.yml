@@ -15,8 +15,9 @@ jobs:
         with:
           distribution: microsoft
           java-version: '21'
-      - name: Install Android SDK platform
-        run: sdkmanager "platforms;android-37.2" "build-tools;37.0.0"
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools platforms;android-37.2 build-tools;37.0.0"
       - run: bash privacy/prepare.sh
       - run: ./gradlew -PisFullBuild=false :androidApp:assembleDebug
       - uses: actions/upload-artifact@v4
