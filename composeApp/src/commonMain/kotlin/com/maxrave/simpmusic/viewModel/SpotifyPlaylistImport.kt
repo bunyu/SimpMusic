@@ -37,9 +37,9 @@ import kotlinx.serialization.json.jsonPrimitive
 
 private val playlistLink =
     Regex("""https://open\.spotify\.com/(?:intl-[a-zA-Z-]+/)?playlist/([A-Za-z0-9]{22})/?(?:[?#][^\s]*)?""")
-private val embeddedData = Regex("""<script[^>]*id="__NEXT_DATA__"[^>]*>(.*?)</script>""", RegexOption.DOT_MATCHES_ALL)
+private val embeddedData = Regex("""<script\b[^>]*\bid="__NEXT_DATA__"[^>]*>(.*?)</script>""", RegexOption.DOT_MATCHES_ALL)
 // The public embed separates artist credits with a comma followed by a nonbreaking space.
-private val artistSeparator = Regex(", * +")
+private val artistSeparator = Regex(", *\u00a0+")
 private val spotifyTrack = Regex("spotify:track:([A-Za-z0-9]{22})")
 
 internal fun spotifyPlaylistId(link: String): String? =
