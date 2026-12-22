@@ -79,10 +79,6 @@ android {
                 )
         }
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-
-        ndk {
-            abiFilters.add(targetAbi)
-        }
     }
 
     bundle {
