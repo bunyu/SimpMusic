@@ -1,3 +1,4 @@
+// Modified for Bunyu Audio, an independent Android fork.
 /*
  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
  * Copyright (C) 2023-present maxrave-dev and contributors
@@ -1823,27 +1824,12 @@ class SharedViewModel(
         }
     }
 
-    /**
-     * [signingCerts]: SHA-256 hex of each certificate this APK is signed with. A failed fetch leaves
-     * the app usable — it plays offline, and an unknown answer must not lock out our own users.
-     */
-    fun checkOfficialBuild(
-        packageName: String,
-        signingCerts: List<String>,
-    ) {
-        if (packageName !in Config.OFFICIAL_PACKAGE_NAMES) {
-            _isOfficialBuild.value = false
-            return
-        }
-        viewModelScope.launch {
-            updateRepository.getFdroidSigningKeys().collect { response ->
-                val keys = response.data
-                // No certificate read at all is an unknown answer, and unknown never blocks.
-                if (response is Resource.Success && keys != null && signingCerts.isNotEmpty() && keys.none { it in signingCerts }) {
-                    _isOfficialBuild.value = false
-                }
-            }
-        }
+    // Verify this independent distribution offline. Missing or extra signers fail closed.
+    fun checkBunyuRelease(packageName: String, signingCerts: List<String>, expected: String) {
+        _isOfficialBuild.value =
+            packageName == "io.github.bunyu.audio" &&
+            expected.length == 64 &&
+            signingCerts.singleOrNull() == expected
     }
 
     fun stopPlayer() {
@@ -2955,4 +2941,3 @@ private fun String.isCanvasVideoUrl(): Boolean = contains(".mp4") || contains(".
 /** When downloaded playlists were last checked for new songs (epoch millis), a single value. */
 private const val PLAYLIST_UPDATES_LAST_RUN_KEY = "downloaded_playlists_last_check"
 private val PLAYLIST_UPDATES_EVERY = 6.hours
-

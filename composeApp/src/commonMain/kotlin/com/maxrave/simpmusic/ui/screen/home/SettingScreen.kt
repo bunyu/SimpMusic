@@ -1,3 +1,4 @@
+// Modified for Bunyu Audio, an independent Android fork.
 /*
  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
  * Copyright (C) 2023-present maxrave-dev and contributors
@@ -601,7 +602,6 @@ import simpmusic.composeapp.generated.resources.use_system_font_description
 import simpmusic.composeapp.generated.resources.use_your_system_equalizer
 import simpmusic.composeapp.generated.resources.user_interface
 import simpmusic.composeapp.generated.resources.user_token
-import simpmusic.composeapp.generated.resources.version
 import simpmusic.composeapp.generated.resources.version_format
 import simpmusic.composeapp.generated.resources.warning
 import simpmusic.composeapp.generated.resources.weekly
@@ -3176,7 +3176,7 @@ fun SettingScreen(
             item(key = "about_us") {
                 SettingGroup(title = stringResource(Res.string.about_us)) {
                     SettingItem(
-                        title = stringResource(Res.string.version),
+                        title = "Based on SimpMusic by maxrave-dev - https://github.com/maxrave-dev/SimpMusic",
                         subtitle = stringResource(Res.string.version_format, VersionManager.getVersionName()),
                         onClick = {
                             navController.navigate(CreditDestination)
@@ -4491,4 +4491,3 @@ private fun kbpsLabel(label: String?): String {
     val kbps = if (getPlatform() == Platform.iOS) ITAG.aacKbpsOf(QUALITY.itagOf(normalized)) else qualityKbps(normalized)
     return kbps?.let { stringResource(Res.string.media_quality_kbps, it.toString()) } ?: normalized
 }
-

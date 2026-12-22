@@ -1,3 +1,4 @@
+// Modified for Bunyu Audio, an independent Android fork.
 /*
  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
  * Copyright (C) 2023-present maxrave-dev and contributors
@@ -295,7 +296,7 @@ class MainActivity : AppCompatActivity() {
         }
         viewModel.getLocation()
 
-        if (!BuildConfig.DEBUG) viewModel.checkOfficialBuild(packageName, signingCertSha256())
+        if (!BuildConfig.DEBUG) viewModel.checkBunyuRelease(packageName, signingCertSha256(), BuildConfig.BUNYU_SIGNER)
         setContent {
             App(viewModel)
         }

@@ -1,3 +1,4 @@
+// Modified for Bunyu Audio, an independent Android fork.
 import java.util.Properties
 
 val isFullBuild: Boolean =
@@ -13,6 +14,10 @@ plugins {
     alias(libs.plugins.compose.compiler)
 }
 
+check(!isFullBuild) { "Bunyu Audio requires -PisFullBuild=false" }
+check(rootProject.file("core/domain/src/commonMain/kotlin/com/maxrave/domain/data/model/lyrics/LyricsSource.kt")
+    .readText().contains("Modified for Bunyu Audio")) { "Run bash privacy/prepare.sh before building" }
+
 android {
     val abis = arrayOf("armeabi-v7a", "arm64-v8a", "x86_64")
 
@@ -22,7 +27,10 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.maxrave.simpmusic"
+        val pin = providers.gradleProperty("bunyuSignerSha256").orNull.orEmpty().lowercase()
+        require(pin.isEmpty() || pin.matches(Regex("[a-f0-9]{64}"))) { "Expected a hex certificate SHA-256" }
+        buildConfigField("String", "BUNYU_SIGNER", "\"$pin\"")
+        applicationId = "io.github.bunyu.audio"
         minSdk = 26
         targetSdk = 36
         versionCode =

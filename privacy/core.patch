@@ -1,0 +1,206 @@
+diff --git a/data/src/commonMain/kotlin/com/maxrave/data/dataStore/DataStoreManagerImpl.kt b/data/src/commonMain/kotlin/com/maxrave/data/dataStore/DataStoreManagerImpl.kt
+index 4f3f283..956cb6e 100644
+--- a/data/src/commonMain/kotlin/com/maxrave/data/dataStore/DataStoreManagerImpl.kt
++++ b/data/src/commonMain/kotlin/com/maxrave/data/dataStore/DataStoreManagerImpl.kt
+@@ -1,3 +1,4 @@
++// Modified for Bunyu Audio, an independent Android fork.
+ /*
+  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
+  * Copyright (C) 2023-present maxrave-dev and contributors
+@@ -54,7 +55,6 @@ import com.maxrave.domain.manager.DataStoreManager.Values.PROXY_TYPE_SOCKS
+ import com.maxrave.domain.manager.DataStoreManager.Values.REPEAT_ALL
+ import com.maxrave.domain.manager.DataStoreManager.Values.REPEAT_MODE_OFF
+ import com.maxrave.domain.manager.DataStoreManager.Values.REPEAT_ONE
+-import com.maxrave.domain.manager.DataStoreManager.Values.SIMPMUSIC
+ import com.maxrave.domain.manager.DataStoreManager.Values.TRUE
+ import com.maxrave.logger.Logger
+ import kotlinx.coroutines.Dispatchers
+@@ -520,7 +520,7 @@ internal class DataStoreManagerImpl(
+             .map { preferences ->
+                 LyricsSourceOrder.read(
+                     stored = preferences[LYRICS_SOURCES],
+-                    mainProvider = preferences[LYRICS_PROVIDER] ?: SIMPMUSIC,
++                    mainProvider = preferences[LYRICS_PROVIDER] ?: "youtube",
+                     spotifyOn = preferences[SPOTIFY_LYRICS] == TRUE,
+                 )
+             }.distinctUntilChanged()
+@@ -1429,7 +1429,7 @@ internal class DataStoreManagerImpl(
+ 
+     override val autoCheckForUpdates =
+         settingsDataStore.data.map { preferences ->
+-            preferences[AUTO_CHECK_FOR_UPDATES] ?: TRUE
++            preferences[AUTO_CHECK_FOR_UPDATES] ?: FALSE
+         }
+ 
+     override suspend fun setAutoCheckForUpdates(autoCheck: Boolean) {
+@@ -1971,7 +1971,7 @@ internal class DataStoreManagerImpl(
+ 
+     override val lastfmScrobbleEnabled: Flow<String> =
+         settingsDataStore.data.map { preferences ->
+-            preferences[LASTFM_SCROBBLE_ENABLED] ?: TRUE
++            preferences[LASTFM_SCROBBLE_ENABLED] ?: FALSE
+         }
+ 
+     override suspend fun setLastfmScrobbleEnabled(enabled: Boolean) {
+@@ -2075,7 +2075,7 @@ internal class DataStoreManagerImpl(
+     }
+ 
+     override val librefmScrobbleEnabled: Flow<String> =
+-        settingsDataStore.data.map { preferences -> preferences[LIBREFM_SCROBBLE_ENABLED] ?: TRUE }
++        settingsDataStore.data.map { preferences -> preferences[LIBREFM_SCROBBLE_ENABLED] ?: FALSE }
+ 
+     override suspend fun setLibrefmScrobbleEnabled(enabled: Boolean) {
+         withContext(Dispatchers.IO) {
+@@ -2107,7 +2107,7 @@ internal class DataStoreManagerImpl(
+     }
+ 
+     override val tealScrobbleEnabled: Flow<String> =
+-        settingsDataStore.data.map { preferences -> preferences[TEAL_SCROBBLE_ENABLED] ?: TRUE }
++        settingsDataStore.data.map { preferences -> preferences[TEAL_SCROBBLE_ENABLED] ?: FALSE }
+ 
+     override suspend fun setTealScrobbleEnabled(enabled: Boolean) {
+         withContext(Dispatchers.IO) {
+@@ -2126,7 +2126,7 @@ internal class DataStoreManagerImpl(
+ 
+     override val listenBrainzScrobbleEnabled: Flow<String> =
+         settingsDataStore.data.map { preferences ->
+-            preferences[LISTENBRAINZ_SCROBBLE_ENABLED] ?: TRUE
++            preferences[LISTENBRAINZ_SCROBBLE_ENABLED] ?: FALSE
+         }
+ 
+     override suspend fun setListenBrainzScrobbleEnabled(enabled: Boolean) {
+@@ -2152,7 +2152,7 @@ internal class DataStoreManagerImpl(
+ 
+     override val blogNotificationEnabled: Flow<String> =
+         settingsDataStore.data.map { preferences ->
+-            preferences[BLOG_NOTIFICATION_ENABLED] ?: TRUE
++            preferences[BLOG_NOTIFICATION_ENABLED] ?: FALSE
+         }
+ 
+     override suspend fun setBlogNotificationEnabled(enabled: Boolean) {
+diff --git a/data/src/commonMain/kotlin/com/maxrave/data/repository/CommonRepositoryImpl.kt b/data/src/commonMain/kotlin/com/maxrave/data/repository/CommonRepositoryImpl.kt
+index f18884a..dd4472b 100644
+--- a/data/src/commonMain/kotlin/com/maxrave/data/repository/CommonRepositoryImpl.kt
++++ b/data/src/commonMain/kotlin/com/maxrave/data/repository/CommonRepositoryImpl.kt
+@@ -1,3 +1,4 @@
++// Modified for Bunyu Audio, an independent Android fork.
+ /*
+  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
+  * Copyright (C) 2023-present maxrave-dev and contributors
+@@ -26,7 +27,6 @@ import com.maxrave.domain.data.entities.NotificationEntity
+ import com.maxrave.domain.data.model.cookie.CookieItem
+ import com.maxrave.domain.data.model.library.LibraryCollectionPreview
+ import com.maxrave.domain.data.model.library.LibraryOverview
+-import com.maxrave.domain.data.model.promo.Promo
+ import com.maxrave.domain.data.type.RecentlyType
+ import com.maxrave.domain.manager.DataStoreManager
+ import com.maxrave.domain.manager.NetworkPrefs
+@@ -243,36 +243,7 @@ internal class CommonRepositoryImpl(
+                             if (secret.isNotBlank()) youTube.tidalClientSecret = secret
+                         }
+                 }
+-            // Fetch job: pull the latest TIDAL credentials from GitHub raw on each launch
+-            // (async, non-blocking). On success we persist into DataStore; the observe job
+-            // above then propagates the new values into YouTube reactively.
+-            val tidalRemoteConfigJob =
+-                launch {
+-                    youTube
+-                        .getTidalRemoteConfig(dev = isDevBuild)
+-                        .onSuccess { config ->
+-                            // Persist only non-blank fields so a malformed/partial file never
+-                            // wipes a previously cached value. No need to diff against the current
+-                            // value — the observe job's distinctUntilChanged already prevents
+-                            // redundant pushes into YouTube.
+-                            config.tidalClientId
+-                                ?.takeIf { it.isNotBlank() }
+-                                ?.let { dataStoreManager.setTidalClientId(it) }
+-                            config.tidalClientSecret
+-                                ?.takeIf { it.isNotBlank() }
+-                                ?.let { dataStoreManager.setTidalClientSecret(it) }
+-                            // Home decides the banner from whatever block is saved when its turn
+-                            // comes: a fetch that lands first serves this launch, a slower one the
+-                            // next. No block means no campaign, so "[]" clears it; an unchanged block
+-                            // costs nothing, DataStore skips equal writes.
+-                            dataStoreManager.putString(
+-                                Promo.cacheKey(isDevBuild),
+-                                config.promos?.toString() ?: "[]",
+-                            )
+-                        }.onFailure {
+-                            Logger.e("RemoteConfig", "TIDAL remote config fetch failed: ${it.message}")
+-                        }
+-                }
++            // No startup download of credentials and promotions.
+             val aiClientProviderJob =
+                 launch {
+                     dataStoreManager.aiProvider.collectLatest { provider ->
+@@ -458,4 +429,4 @@ private const val LIBRARY_ARTWORK = 3
+ expect fun getCookies(
+     url: String,
+     packageName: String,
+-): CookieItem
+\ No newline at end of file
++): CookieItem
+diff --git a/data/src/commonMain/kotlin/com/maxrave/data/repository/PlaylistRepositoryImpl.kt b/data/src/commonMain/kotlin/com/maxrave/data/repository/PlaylistRepositoryImpl.kt
+index 6574a16..fa11670 100644
+--- a/data/src/commonMain/kotlin/com/maxrave/data/repository/PlaylistRepositoryImpl.kt
++++ b/data/src/commonMain/kotlin/com/maxrave/data/repository/PlaylistRepositoryImpl.kt
+@@ -1,3 +1,4 @@
++// Modified for Bunyu Audio, an independent Android fork.
+ /*
+  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
+  * Copyright (C) 2023-present maxrave-dev and contributors
+@@ -921,23 +922,7 @@ internal class PlaylistRepositoryImpl(
+             emit(localDataSource.getYourYouTubePlaylistList(emailPageId))
+         }.flowOn(Dispatchers.IO)
+ 
++    // No requests to the upstream chart service.
+     override fun getChartPlaylist(): Flow<Resource<List<ChartItem>>> =
+-        flow {
+-            youTube
+-                .getSimpMusicChart()
+-                .onSuccess { response ->
+-                    val data = response.data?.filterNotNull() ?: emptyList()
+-                    val result =
+-                        data.mapNotNull {
+-                            ChartItem(
+-                                name = it.name ?: return@mapNotNull null,
+-                                ytPlaylistId = it.youtubePlaylistId ?: return@mapNotNull null,
+-                            )
+-                        }
+-                    emit(Resource.Success(result))
+-                }.onFailure { exception ->
+-                    exception.printStackTrace()
+-                    emit(Resource.Error<List<ChartItem>>(exception.message ?: "Unknown error"))
+-                }
+-        }.flowOn(Dispatchers.IO)
+-}
+\ No newline at end of file
++        flow { emit(Resource.Success(emptyList<ChartItem>())) }
++}
+diff --git a/domain/src/commonMain/kotlin/com/maxrave/domain/data/model/lyrics/LyricsSource.kt b/domain/src/commonMain/kotlin/com/maxrave/domain/data/model/lyrics/LyricsSource.kt
+index 061b0fe..89b74f4 100644
+--- a/domain/src/commonMain/kotlin/com/maxrave/domain/data/model/lyrics/LyricsSource.kt
++++ b/domain/src/commonMain/kotlin/com/maxrave/domain/data/model/lyrics/LyricsSource.kt
+@@ -1,3 +1,4 @@
++// Modified for Bunyu Audio, an independent Android fork.
+ /*
+  * SimpMusic - https://github.com/maxrave-dev/SimpMusic
+  * Copyright (C) 2023-present maxrave-dev and contributors
+@@ -48,7 +49,7 @@ object LyricsSourceOrder {
+ 
+     /**
+      * The list in [stored]. Someone who never changed it gets the [mainProvider] they had picked on top and
+-     * the rest below it. YouTube's captions are often machine-made, so they stay off unless picked.
++     * the rest below it. Only YouTube starts enabled. New providers require opt-in.
+      *
+      * A source [stored] does not know (added by a later version) goes to the bottom, and an unknown name is
+      * dropped. Spotify has a switch of its own in the Spotify section, so [spotifyOn] decides its row.
+@@ -73,7 +74,7 @@ object LyricsSourceOrder {
+             LyricsSource.entries
+                 .filter { source -> known.none { it.source == source } }
+                 .sortedByDescending { untouched && it == main }
+-                .map { LyricsSourceSetting(it, enabled = it != LyricsSource.YOUTUBE || (untouched && it == main)) }
++                .map { LyricsSourceSetting(it, enabled = it == LyricsSource.YOUTUBE && untouched) }
+         return (known + added).map { if (it.source == LyricsSource.SPOTIFY) it.copy(enabled = spotifyOn) else it }
+     }
+ 

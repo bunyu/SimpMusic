@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Modified for Bunyu Audio, an independent Android fork. -->
 <resources>
-    <string name="app_name" translatable="false">SimpMusic</string>
+    <string name="app_name" translatable="false">Bunyu Audio</string>
 </resources>
