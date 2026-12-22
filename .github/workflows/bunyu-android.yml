@@ -28,7 +28,7 @@ jobs:
           packages: "platform-tools platforms;android-37.2 build-tools;37.0.0"
       - run: bash privacy/prepare.sh
       - run: ./gradlew -PisFullBuild=false :androidApp:assembleDebug
-      - name: Sign and verify APKs
+      - name: Sign and verify the ARM64 APK
         env:
           BUNYU_ANDROID_KEYSTORE: ${{ secrets.BUNYU_ANDROID_KEYSTORE }}
         run: |
@@ -37,14 +37,18 @@ jobs:
           trap 'rm -f -- "$keystore"' EXIT
           printf '%s' "$BUNYU_ANDROID_KEYSTORE" | base64 --decode > "$keystore"
           signer="$ANDROID_HOME/build-tools/37.0.0/apksigner"
-          for apk in androidApp/build/outputs/apk/debug/*.apk; do
-            "$signer" sign --ks "$keystore" --ks-key-alias androiddebugkey --ks-pass pass:android --key-pass pass:android "$apk"
-            "$signer" verify --print-certs "$apk" |
-              grep -F 'certificate SHA-256 digest: 7f765e7be76b0cc4e685d7fa9e0a9856bbce7d9bf49e90f74c60351262d70872' >/dev/null
-          done
+          apks=(androidApp/build/outputs/apk/debug/*.apk)
+          expected=androidApp/build/outputs/apk/debug/androidApp-arm64-v8a-debug.apk
+          if [[ ${#apks[@]} -ne 1 || "${apks[0]}" != "$expected" || ! -f "$expected" ]]; then
+            echo "::error::Expected exactly one APK at $expected."
+            exit 1
+          fi
+          "$signer" sign --ks "$keystore" --ks-key-alias androiddebugkey --ks-pass pass:android --key-pass pass:android "$expected"
+          "$signer" verify --print-certs "$expected" |
+            grep -F 'certificate SHA-256 digest: 7f765e7be76b0cc4e685d7fa9e0a9856bbce7d9bf49e90f74c60351262d70872' >/dev/null
       - uses: actions/upload-artifact@v4
         with:
           name: bunyu-audio-debug
-          path: androidApp/build/outputs/apk/debug/*.apk
+          path: androidApp/build/outputs/apk/debug/androidApp-arm64-v8a-debug.apk
           if-no-files-found: error
           retention-days: 3

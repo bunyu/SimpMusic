@@ -19,7 +19,7 @@ check(rootProject.file("core/domain/src/commonMain/kotlin/com/maxrave/domain/dat
     .readText().contains("Modified for Bunyu Audio")) { "Run bash privacy/prepare.sh before building" }
 
 android {
-    val abis = arrayOf("armeabi-v7a", "arm64-v8a", "x86_64")
+    val targetAbi = "arm64-v8a"
 
     namespace = "com.maxrave.simpmusic"
     compileSdk {
@@ -81,15 +81,22 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         ndk {
-            abiFilters.add("x86_64")
-            abiFilters.add("armeabi-v7a")
-            abiFilters.add("arm64-v8a")
+            abiFilters.add(targetAbi)
         }
     }
 
     bundle {
         language {
             enableSplit = false
+        }
+    }
+
+    splits {
+        abi {
+            isEnable = true
+            reset()
+            isUniversalApk = false
+            include(targetAbi)
         }
     }
 
@@ -101,14 +108,6 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
-            splits {
-                abi {
-                    isEnable = true
-                    reset()
-                    isUniversalApk = true
-                    include(*abis)
-                }
-            }
         }
         debug {
             isMinifyEnabled = false
