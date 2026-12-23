@@ -1,9 +1,17 @@
 name: Bunyu Audio private Android test
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      publish_apk:
+        description: Publish a directly downloadable APK as a GitHub prerelease
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
   debug:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -52,3 +60,13 @@ jobs:
           path: androidApp/build/outputs/apk/debug/androidApp-arm64-v8a-debug.apk
           if-no-files-found: error
           retention-days: 3
+
+      - name: Publish ARM64 APK
+        if: inputs.publish_apk
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "arm64-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" \
+            "androidApp/build/outputs/apk/debug/androidApp-arm64-v8a-debug.apk" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --prerelease --title "Bunyu Audio ARM64 build $GITHUB_RUN_NUMBER" \
+            --notes "Signed ARM64 debug APK for direct installation."
